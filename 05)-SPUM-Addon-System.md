@@ -62,31 +62,65 @@ For installation of SPUM, see Building a SPUM Usage Environment.
 10) The process of reinstalling Resources after additional SPUM or expansion packs are installed is required.
 Go to [Assets->SPUM->Scene] Internal ‘SPUM_Scene’.
 
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c7da1996-db85-4c1b-99d6-44bf5c38ba20)
 
 11) If you have an existing SPUM environment, click ‘Reinstall Resources Data’ inside the Inspector in SPUM_Manager to reinstall the resources.
 If this is the first SPUM run, press the ‘Install Resources Data’ button.
 
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/d1d9716a-f8f7-4228-b285-66839109d1ad)
 
 12) If you look at the internal resources after running ‘SPUM_Scene’, you can see that the expansion pack is well applied.
 
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/03856b6f-0437-4498-b807-89f070477358)
 
 ***
 
 
 # 2D Retro Heroes
 
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2603a773-4657-4c7c-9e20-fbdfeee04b71)
+
+[https://assetstore.unity.com/packages/2d/characters/2d-retro-heroes-spum-premium-addon-pack-192747](https://assetstore.unity.com/packages/2d/characters/2d-retro-heroes-spum-premium-addon-pack-192747)
+
+2D Retro Hero Pack is a great retro unit package for 2D game production.
+
 ***
 
 # 2D Monster Undead
+
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/99afe51d-5bac-4551-bc07-e4274eca9711)
+
+[https://assetstore.unity.com/packages/2d/characters/2d-monster-undead-spum-premium-addon-pack-200884](https://assetstore.unity.com/packages/2d/characters/2d-monster-undead-spum-premium-addon-pack-200884)
+
+The 2D Monster Undead Pack is a great unit package for 2D gaming.
 
 ***
 
 # 2D Monster Orc
 
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c6ed22c6-9bf9-4d28-9f2d-08e193f8abb1)
+
+[https://assetstore.unity.com/packages/2d/characters/2d-monster-orc-spum-premium-addon-pack-197211](https://assetstore.unity.com/packages/2d/characters/2d-monster-orc-spum-premium-addon-pack-197211)
+
+The 2D Monster Orc Pack is a great unit package for 2D game production
+
 ***
 
 # 2D Elf Heroes
 
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c62cedd2-32ef-46b8-b591-6df7b93c7391)
+
+[https://assetstore.unity.com/packages/2d/characters/2d-elf-spum-premium-addon-pack-217136](https://assetstore.unity.com/packages/2d/characters/2d-elf-spum-premium-addon-pack-217136)
+
+The 2D Elf Pack is a great unit package for 2D game production.
+
 ***
 
 # Pixel Units Basic
+
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4c298563-675c-477f-bce0-ec7b45f8eb84)
+
+[https://assetstore.unity.com/packages/2d/characters/pixel-units-spum-bundle-pack-basic-192104](https://assetstore.unity.com/packages/2d/characters/pixel-units-spum-bundle-pack-basic-192104)
+
+Pixel Unit Bundle Pack is a great unit bundle pack for 2D game production.
+
