@@ -55,7 +55,6 @@ Then press the ‘Import’ button on the lower right to proceed with the import
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9f8cfb8f-19af-4f57-9c3c-037202392fc6)
 
 
-
 9) Let’s take a look at the process of building units with expansion pack resources using SPUM.
 For installation of SPUM, see Building a SPUM Usage Environment.
 
@@ -69,6 +68,7 @@ If this is the first SPUM run, press the ‘Install Resources Data’ button.
 
 
 12) If you look at the internal resources after running ‘SPUM_Scene’, you can see that the expansion pack is well applied.
+
 
 ***
 
