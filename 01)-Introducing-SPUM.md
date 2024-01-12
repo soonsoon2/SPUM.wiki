@@ -38,3 +38,34 @@ In addition, a separate license agreement must be entered into for use.
 
 Contact
 [soonsoon@soonsoons.com](mailto:soonsoon@soonsoons.com)
+
+#Free Version
+1. Before we go any further
+The free version of SPUM is distributed to individual users/students/amateur developers for the SPUM experience.
+[[Explore free SPUM ](https://www.soonsoon.co/docs/intoroduce/licence-free/)[licenses](https://www.soonsoon.co/docs/spum/spum-end-user-license-agreement/)]
+
+2. Download the free version of SPUM and build your environment
+1) Access the link below for downloading the free version of SPUM.
+Link to SPUM free version – https://github.com/soonsoon2/SPUM/releases/tag/free
+
+2) Click ‘SPUM_1.0.2._Free.unitypackage’ to download.
+
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/fe3102f3-32e7-462d-a18e-a1ae9269c51c)
+
+3) Drag & Drop the downloaded ‘SPUM_1.0.2._Free.unitypackage’ into the Unity project.
+Then click ‘Import’ to add the file.
+
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4882c6cd-30d3-44a4-8170-afedb5d10ea1)
+
+4) Double-click and run ‘SPUM_Scene’ in the [Asset->SPUM->Scene] path.
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6e08458e-01e4-4f9d-b900-b0aa2a3c02af)
+
+5) Select ‘SPUM_Manager’ inside Hierarchy of ‘SPUM_Scene’.
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3388b8bc-2583-4f41-b8a3-982369e8f7f7)
+
+6) Click ‘Install Resources Data’ inside the Inspector to load the initial resource.
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2677eb50-0711-43ed-8a84-4c22e62ee599)
+
+7) When you run this scene, you can see that the free version of SPUM is functioning
+![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3c9e0f6f-ad78-48ef-94f3-25bfcbe73480)
+
