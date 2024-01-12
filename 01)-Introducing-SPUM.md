@@ -18,7 +18,7 @@ Link to Purchase : : https://assetstore.unity.com/packages/2d/characters/2d-pix
 
 ![0](https://github.com/soonsoon2/SPUM_Official/assets/25531159/40ac7994-b30a-4cdf-aba7-60c6a3c11ed8)
 
-# SPUM END USER LICENSE
+# License
 
 **1. About SPUM Paid Licenses**
 
