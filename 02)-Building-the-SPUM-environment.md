@@ -1,7 +1,37 @@
+# INSTALLATION COMPATIBILITY
+
+**1. Installation Environment**
+SPUM is available in the Unity version below.
+
+* Unity 2019.x and later stabilization version
+* Unity 2020.x and later stabilization version
+* Unity 2021. x and later stabilization version
+* More recent stabilized versions
+
+It may also be available in versions not described above, but may not be official support.
+If there is a problem using the installation above the latest version, please contact the manufacturer.
+
+**2. Usage Compatibility**
+
+SPUM supports the Unity Editor on the platform listed below.
+
+* Windows Desktop & Mac Standalone
+* WebGL Web
+* Android & iOS Mobile
+
+< It is compatible with many other platforms.>
+
+However, it is officially used in the Editor environment of the platform, so it is not that SPUM’s editor function can be built and used as it is.
+
+*. Most features of SPUM are available on the Unity Editor, and most features are not available after the build.
+
+# Setting an environment
+
 1. Install SPUM in Unity Editor
 *. This tutorial was created in the Mac environment, Unity 2021.3.14f1 version.
 
-https://youtu.be/lnvNWuovnRs
+
+[![Video Label](https://img.youtube.com/vi/lnvNWuovnRs/0.jpg)](https://youtu.be/lnvNWuovnRs)
 
 1) In the Unity Editor, create a new project to install SPUM.
 If you are adding SPUM to an existing project, you do not need to create a new project.
