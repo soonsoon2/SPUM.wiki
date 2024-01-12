@@ -1,4 +1,4 @@
-# HOW TO RUN
+# How to run
 
 **1. Running a SPUM**
 *. Proceed with SPUM added to Unity Editor.
@@ -17,7 +17,7 @@ If the installation did not proceed, refer to the .
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/eaff21a0-6cad-42c7-b6e9-811a0aec008e)
 
 
-# TRIBE SETTING
+# Tribe Setting
 
 **1. What is tribe setting?**
 
@@ -39,7 +39,7 @@ It is recommended to select a tribe and use it as a way to decorate the characte
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/fab2de2c-d7a2-40c2-8f26-e13b53cebb90)
 
 
-# CLASS SETTING
+# Class Setting
 
 **1. What is Class Settings?**
 
@@ -59,7 +59,7 @@ You can release the vehicle by selecting the Trash icon.
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2de85cdc-cb36-40cb-9e47-d65a984d45e1)
 
 
-# APPEARANCE SETTINGS
+# Appearance Settings
 
 **1. What is Character Appearance Settings?**
 
