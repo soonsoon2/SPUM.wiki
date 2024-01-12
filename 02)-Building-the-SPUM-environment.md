@@ -60,16 +60,15 @@ When you select that object, you will see the warning message “You need to ins
 
 
 
-Press the ‘Install Resources Data’ button to install the initial resource environment required for SPUM use.
+ Press the ‘Install Resources Data’ button to install the initial resource environment required for SPUM use.
 
 
 10) SPUM resource installation is complete. Now, we need to check some things to use SPUM.
 
-SPUM is available in 2D views.
-
+ SPUM is available in 2D views.
 Therefore, we recommend that you click the “2D” tab in the thin window to set it to the 2D screen and use it.
-ㅤ
-To use SPUM, the required resources must be located within the [Assets-Resources-SPUM folder]. If these data are lost, it may not be possible to create and save characters correctly. You can identify the problem through the log messages in the SPUM_Manager or Unity Console window.
+
+ To use SPUM, the required resources must be located within the [Assets-Resources-SPUM folder]. If these data are lost, it may not be possible to create and save characters correctly. You can identify the problem through the log messages in the SPUM_Manager or Unity Console window.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6e4d8cc5-2114-4d41-9616-787466e22964)
 
