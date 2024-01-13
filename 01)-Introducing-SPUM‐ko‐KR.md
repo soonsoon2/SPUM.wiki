@@ -27,24 +27,23 @@ Link to Purchase : : https://assetstore.unity.com/packages/2d/characters/2d-pix
 
 SPUM 유료 버전을 활용하여 만든 리소스는 상업적 용도로 사용 가능합니다.
 
-단, 현재 스펌은 유니티 에디터 전용으로, 유니티를 사용한 게임 프로젝트 외, 유니티 EULA 에서 정의하고 있는 분야 외에서는 사용이 불가능합니다. (**[[Standard Unity Asset Store EULA 살펴보기](https://unity.com/legal/as-terms)](https://unity.com/legal/as-terms)**)
+단, 현재 스펌은 유니티 에디터 전용으로, 유니티를 사용한 게임 프로젝트 외, 유니티 EULA 에서 정의하고 있는 분야 외에서는 사용이 불가능합니다. 
+
+(**[[Standard Unity Asset Store EULA 살펴보기](https://unity.com/legal/as-terms)](https://unity.com/legal/as-terms)**)
 
 이외 사용을 위헤서는 별도의 사용 라이센스 계약을 체결해야합니다.
-
-In addition, a separate license agreement must be entered into for use.
 
 **2. SPUM 무료 라이센스 안내**
 
 SPUM 무료 버젼을 활용하여 만든 리소스는 상업적 용도로 사용 불가능합니다.
-
 무료 버젼의 경우는 개인의 학습 및 테스트 제작을 위해서 제공되는 라이센스 입니다.
-
 이외 사용을 위헤서는 별도의 사용 라이센스 계약을 체결해야합니다.
 
 문의
+
 [soonsoon@soonsoons.com](mailto:soonsoon@soonsoons.com)
 
-#SPUM 무료버전
+# SPUM 무료버전
 
 **1. 들어가기에 앞서**
 
@@ -67,14 +66,18 @@ SPUM 무료버전 링크 – **https://github.com/soonsoon2/SPUM/releases/tag/f
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4882c6cd-30d3-44a4-8170-afedb5d10ea1)
 
 4) [Assets->SPUM->Scene] 경로 내 ‘SPUM_Scene’ 을 더블클릭해 실행합니다.
+
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6e08458e-01e4-4f9d-b900-b0aa2a3c02af)
 
 5) ‘SPUM_Scene’ 의 Hierarchy 내부 ‘SPUM_Manager’ 를 선택합니다.
+
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3388b8bc-2583-4f41-b8a3-982369e8f7f7)
 
 6) 최초 리소스를 불러오기 위해 Inspector 내부 ‘Install Resources Data’ 를 클릭합니다.
+
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2677eb50-0711-43ed-8a84-4c22e62ee599)
 
 7) 해당 씬을 실행하면 SPUM 무료버전이 정상적으로 동작하는 것을 확인할 수 있습니다.
+
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3c9e0f6f-ad78-48ef-94f3-25bfcbe73480)
 
