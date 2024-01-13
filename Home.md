@@ -48,4 +48,4 @@ Please refer to the index below.
 
 ## Contact
 For Contact, please contact the email address below.
-soonsoon@soonsoons.comhttps://github.com/soonsoon2/SPUM/wiki/_new
+[soonsoon@soonsoons.com](soonsoon@soonsoons.com)
