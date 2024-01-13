@@ -1,6 +1,6 @@
 # Prefab 추출
 
-** 1. Prefab 추출기능**
+**1. Prefab 추출기능**
 
 SPUM을 통해 제작된 캐릭터는 Prefab 형식으로 저장되어 있습니다.
 
@@ -9,7 +9,7 @@ SPUM을 통해 제작된 캐릭터는 Prefab 형식으로 저장되어 있습니
 
 [![Video Label](https://img.youtube.com/vi/5xbX4msUnlI/0.jpg)](https://youtu.be/5xbX4msUnlI)
 
-** 2. Prefab 추출하기**
+**2. Prefab 추출하기**
 
 1) Export Package 클릭
 
@@ -36,7 +36,7 @@ SPUM을 통해 제작된 캐릭터는 Prefab 형식으로 저장되어 있습니
 
 # Atlas, GIF 추출
 
-** 1.Atlas, GIF 추출이란?**
+**1.Atlas, GIF 추출이란?**
 
 SPUM은 제작한 캐릭터를 이미지 및 Gif 파일 형식으로 추출할 수 있습니다.
 
@@ -45,7 +45,7 @@ SPUM은 제작한 캐릭터를 이미지 및 Gif 파일 형식으로 추출할 �
 [![Video Label](https://img.youtube.com/vi/9RFScvge30Y/0.jpg)](https://youtu.be/9RFScvge30Y)
 
 
-** 2. Atlas, GIF 추출하기**
+**2. Atlas, GIF 추출하기**
 
 1) [Assets->Spum->Sprite_SheetExporter(Beta)->Scene] 경로 내 ‘SPUM_SheetExporter’ 를 실행합니다.
 
@@ -113,13 +113,13 @@ Game 창의 크기를 늘린 후 다시 추출하면 정상적으로 동작하�
 
 # 유니티 프로젝트 Prefab 적용
 
-** 1. 유니티 프로젝트 Prefab 적용이란?**
+**1. 유니티 프로젝트 Prefab 적용이란?**
 
 SPUM을 통해 만든 캐릭터는 Export를 통해 Package 형식으로 추출하여 내 프로젝트에 추가하여 활용할 수 있습니다.
 
 캐릭터 추출 방법은 [Prefab 추출] 을 참고하십시오.
 
-** 2. 유니티 프로젝트 Prefab 적용하기**
+**2. 유니티 프로젝트 Prefab 적용하기**
 
 1) SPUM 캐릭터를 불러오기 위해 유니티 프로젝트에서 [Import Package->Custom Package] 를 클릭합니다.
 
@@ -221,13 +221,13 @@ SPUM을 통해 만든 캐릭터는 Export를 통해 Package 형식으로 추출�
 
 # 유니티 프로젝트 Atlas 적용
 
-** 1. 유니티 프로젝트 Atlas 적용이란?**
+**1. 유니티 프로젝트 Atlas 적용이란?**
 
 SPUM을 통해 만든 캐릭터를 Export를 통해 Atlas 및 Gif 형식으로 추출하여 내 프로젝트에 추가하여 활용할 수 있습니다.
 
 캐릭터 Atlas 추출 방법은 [ATLAS, GIF 추출] 을 참고하십시오.
 
-** 2. 유니티 프로젝트 Atlas 적용하기**
+**2. 유니티 프로젝트 Atlas 적용하기**
 
 1) 유니티 에디터에 생성한 캐릭터 Atlas 를 삽입합니다.
 
