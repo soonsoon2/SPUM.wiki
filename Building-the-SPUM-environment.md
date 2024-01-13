@@ -1,4 +1,4 @@
-# INSTALLATION COMPATIBILITY
+# Install Compatibility
 
 **1. Installation Environment**
 SPUM is available in the Unity version below.
