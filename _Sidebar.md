@@ -1,4 +1,4 @@
-## [Introducing SPUM](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM)
+## Introducing SPUM
 
 > [About SPUM](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#about-spum)
 
@@ -7,14 +7,14 @@
 > [License](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#license)
 
 
-## [Build environment](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment)
+## Build environment
 
 > [Install Compatibility](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#install-compatibility)
 
 > [Setting an environment](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#setting-an-environment)
 
 
-## [How to use](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM)
+## How to use
 
 > [How to run](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#how-to-run)
 
@@ -27,7 +27,7 @@
 > [Animation](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#animation)
 
 
-## [Export Chracters](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters)
+## Export Chracters
 
 > [Export Prefab](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#export-prefab)
 
@@ -38,7 +38,7 @@
 > [Using sheet image](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#using-sheet-image)
 
 
-## [Addon System](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System)
+## Addon System
 
 > [Applying add-on](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#applying-add-on)
 
@@ -52,7 +52,7 @@
 
 > [Pixel Units Basic](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#pixel-units-basic)
 
+## Other Information
 
-## [Other Information](https://github.com/soonsoon2/SPUM/wiki/SPUM-Other-Information)
-
+> [Other Information](https://github.com/soonsoon2/SPUM/wiki/SPUM-Other-Information)
 
