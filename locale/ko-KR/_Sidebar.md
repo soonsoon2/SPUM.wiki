@@ -1,3 +1,11 @@
+  
+***
+
+## [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
+
+***
+
+
 ### SPUM 에 대한 소개
 * [SPUM 이란?](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%9D%B4%EB%9E%80)  
 * [SPUM 구매](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EA%B5%AC%EB%A7%A4)  
