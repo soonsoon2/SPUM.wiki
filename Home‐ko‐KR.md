@@ -2,12 +2,11 @@
 
 ## 위키 페이지 소개
 
-이 페이지는 SPUM 사용자를 위한 메뉴얼 위키 페이지 저장소입니다. **[SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715?locale=ko-KR) (Soonsoon Pixel Unit Maker)** .
+이 페이지는 SPUM 사용자를 위한 메뉴얼 위키 페이지 저장소입니다. **[SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715?locale=ko-KR) (Soonsoon Pixel Unit Maker)**  
 
 영문 사용자를 위한 위키 문서는 [English Wiki](https://github.com/soonsoon2/SPUM/wiki) 페이지를 참조해주세요.
 
-아래 항목을 통해서 SPUM 에 대한 소개와 구매 방법, 라이센스, 설치방법 및 사용방법과 다른 기타 정보를 살펴볼 수 있습니다. 
-
+아래 항목을 통해서 SPUM 에 대한 소개와 구매 방법, 라이센스, 설치방법 및 사용방법과 다른 기타 정보를 살펴볼 수 있습니다.   
 자세한 내용은 아래 항목을 참조해주세요.
 
 ### Introducing SPUM  
