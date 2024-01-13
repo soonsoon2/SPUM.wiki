@@ -1,4 +1,4 @@
-# SPUM Wiki
+# SPUM Wiki Documentation
 
 ## Introduction
 
