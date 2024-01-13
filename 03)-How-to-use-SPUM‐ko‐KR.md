@@ -9,14 +9,17 @@
 [![Video Label](https://img.youtube.com/vi/vwRs-6DTggc/0.jpg)](https://youtu.be/vwRs-6DTggc)
 
 
+
 1) [Assets->SPUM->Scene] 경로의 ‘SPUM_Scene.unity’ 씬을 실행합니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/56a82500-e9da-4972-bb7b-2a1545e3f45c)
 
 
+
 2) 실행을 시키면 아래와 같이 SPUM 이 동작하는 모습을 볼 수 있습니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/eaff21a0-6cad-42c7-b6e9-811a0aec008e)
+
 
 
 # SPUM 캐릭터 종족 설정
@@ -27,11 +30,13 @@ SPUM 화면의 사람모양 아이콘 ‘종족선택’ 을 클릭하여 종족
 
 피부색 및 언데드, 엘프 등 캐릭터의 틀을 잡는 기능입니다.
 
+
 * 캐릭터의 뼈대가 되는 속성입니다.
 
 종족을 설정하면 꾸며둔 외모가 초기화가 됩니다.
 
 종족을 선택 후 캐릭터를 꾸미는 방식으로 활용는 것을 추천합니다.
+
 
 **2. 종족 설정하기**
 
@@ -39,9 +44,11 @@ SPUM 화면의 사람모양 아이콘 ‘종족선택’ 을 클릭하여 종족
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/b487be74-be3f-4518-b94e-9ac45131c0d0)
 
+
 2) 원하는 종족을 선택합니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/fab2de2c-d7a2-40c2-8f26-e13b53cebb90)
+
 
 
 # SPUM 캐릭터 병과 설정
@@ -52,11 +59,13 @@ SPUM 내부 병과선택 기능을 통해 기마병을 설정할 수 있습니�
 
 탈것에 탑승한 기마병 캐릭터는 보병 캐릭터와 애니메이션의 차이가 있습니다.
 
+
 **2. 병과 설정하기**
 
 1) 병과선택 버튼을 클릭합니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/31f07a6a-5c89-4a5a-901e-41a780b980cf)
+
 
 2) 원하는 탈것을 선택합니다.
 
@@ -67,7 +76,7 @@ SPUM 내부 병과선택 기능을 통해 기마병을 설정할 수 있습니�
 
 # SPUM 캐릭터 외형 설정
 
-**1. 캐릭터 외형 설정이란?**
+** 1. 캐릭터 외형 설정이란?**
 
 SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 설정할 수 있습니다.
 
@@ -79,7 +88,8 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 좌측 상단부터 **[눈, 머리, 수염, 모자, 상의, 하의, 견갑, 망토, 왼손무기, 오른손무기]** 그리고 랜덤버튼과 아이템 리셋으로 구성되어 있습니다.
 
-**2. 캐릭터 외형 설정하기**
+
+** 2. 캐릭터 외형 설정하기**
 
 1) 머리 선택창 호출
 
@@ -89,6 +99,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e12d11f7-e948-496a-98d8-dbf7764977d8)
 
+
 2) 머리 스타일 결정
 
 적절한 머리 스타일을 골라 선택합니다.
@@ -97,11 +108,13 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/78795b9b-7e53-4678-a148-8a2539574e46)
 
+
 머리 선택창 상단의 버튼은 버전 및 확장팩에 따른 분류입니다.
 
 선택에 따라 원하는 카테고리의아이템만 살펴볼 수 있습니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9d400941-5cf3-488c-a2aa-f74c89d22c04)
+
 
 3) 머리 색상 결정
 
@@ -112,6 +125,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 ‘C’ 버튼을 눌러 색상 변경창을 호출합니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/a4bd8a67-cf99-4601-a605-8c22b3aee705)
+
 
 변경창에서 원하는 색상을 선택하여 머리 색상을 변경합니다.
 
@@ -156,6 +170,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/dc55a396-8389-4ebe-a2af-449263175884)
 
+
 7) 전체 랜덤기능
 
 If you want to give randomness to the entire appearance of the character, you can use ‘ALL ITEMS RANDOM’.
@@ -170,6 +185,7 @@ Sets all appearances at random except for locked appearance elements.
 잠금 처리된 외형요소를 제외한 모든 외형을 랜덤으로 설정합니다.
 
 ![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/8ad305f9-c44a-4424-bbc7-54d95b4d5bee)
+
 
 8) 전체 초기화
 
