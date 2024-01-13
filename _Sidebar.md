@@ -1,4 +1,4 @@
-## 스펌을 소개합니다. 
+## Introducing SPUM
 * [About SPUM](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#about-spum)  
 * [PURCHASE](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#purchase)  
 * [License](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#license) 
