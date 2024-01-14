@@ -28,6 +28,7 @@ If you set the tribe, your appearance will be initialized.
 It is recommended to select a tribe and use it as a way to decorate the character.
 
 **2. How to tribe setting**
+
 1) Click the Select tribe button.
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/a188e9dd-8945-4026-96c2-cdb5048f6e15)
@@ -189,12 +190,13 @@ When the maximum/minimum size within the SPUM is reached, messages ‘REACHED MA
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/145e824e-5e6d-4def-a969-55b06bf8de9b)
 
 * Animation List function
+
 You can observe the operation of the animation through various animations provided inside the SPUM.
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/edb8291b-08ff-4434-aa3f-40705c494418)
 
 
-#SAVE & MODIFICATION
+# SAVE & MODIFICATION
 
 **1. What is Save/Modify Character?**
 
@@ -237,7 +239,7 @@ If you press the button, the character you are decorating will be initialized, s
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/83b781c2-f0bb-4833-8607-24e4b23b306f)
 
-#SAMPLE SCENE
+# SAMPLE SCENE
 
 **1. What is the SPUM Sample scene?**
 
