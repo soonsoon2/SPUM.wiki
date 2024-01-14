@@ -17,7 +17,7 @@ SPUM을 통해 제작된 캐릭터는 Prefab 형식으로 저장되어 있습니
 
 마우스로 우클릭하여 Export Package를 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3a052363-5391-4b58-92d9-4d2f966819f3)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f5f1f4ff-842d-4a3d-a70d-8089403ea3cf)
 
 2) Export 진행
 
@@ -25,11 +25,11 @@ SPUM을 통해 제작된 캐릭터는 Prefab 형식으로 저장되어 있습니
 
 원하는 저장 경로를 설정한 후, ‘저장’을 누르면 Package 파일로 저장이 완료됩니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/b8c56112-9fca-4302-b844-ba08fa0e1edd)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b5d2e620-d63c-4df7-a63c-40aac80a79db)
 
 추출이 완료된 캐릭터는 지정된 경로에 ‘캐릭터명.unitypackage’ 형식으로 저장되어 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/0fda0b12-1655-4403-b180-5666fbe58283)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/bc802cc2-a43f-43a6-9a58-1f74fab933e4)
 
 
 ***
@@ -49,25 +49,25 @@ SPUM은 제작한 캐릭터를 이미지 및 Gif 파일 형식으로 추출할 �
 
 1) [Assets->Spum->Sprite_SheetExporter(Beta)->Scene] 경로 내 ‘SPUM_SheetExporter’ 를 실행합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/b28a2326-b150-40db-85b4-4a0523db1a5b)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/6ffb6d03-9ac1-4ef9-b9d4-6a318f7303ba)
 
 2) Hierarchy 내부 ‘SPUM_ExporterManager’ 를 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3eeb4b77-e822-4045-af7b-d8adfc0c2952)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/4cce8e1c-2eed-408a-bc0b-db3be2e348fe)
 
 3) Inspector 내부 ‘SPUM_Exporter’ 의 속성 ‘Unit Prefab’ 옆 아이콘을 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/88582198-2a9b-4fd3-a792-db2b7181c431)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/e7a5e7ee-d70c-45ce-8844-e887be05a054)
 
 4) ‘Select GameObject’ 창이 뜨면, ‘Assets’ 를 클릭 후 원하는 캐릭터 프리팹을 선택합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/bb2b116f-b072-48bf-8171-af98a91e1b3c)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/6fea7b5a-0a45-4036-b8cd-bee274f9ef0b)
 
 5) 원하는 캐릭터의 직업을 선택합니다.
 
 직업별로 애니메이션모션의 차이가 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/5a43b737-02b3-48cb-bbd5-a333c0e00eda)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/afe9f85f-04ab-41bf-ae23-f1863bd3b364)
 
 6) ‘SPUM_Exporter’ 내부 속성을 활용해 이미지 이름, 사이즈 등 다양한 속성값을 설정합니다.
 
@@ -91,13 +91,13 @@ SPUM은 제작한 캐릭터를 이미지 및 Gif 파일 형식으로 추출할 �
 
 설정이 완료되었다면 ‘Make Sprite Images’를 클릭하여 Gif 및 Sprite 이미지를 생성합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6f127c80-680c-4ece-9846-437f41d4a020)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/e84f12a1-309e-4ea1-9f77-1b3c00e83319)
 
 7) 이미지 생성작업이 끝나면 [Assets->Spum->ScreenShots] 경로 내 생성된 Atlas들을 확인할 수 있습니다.
 
 또한 GifExports 폴더 내 각 모션별로 분류된 Gif 파일 역시 확인할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e0e9fbbd-c53c-4d1e-b3fc-7660671dabf5)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b6232e6f-15ce-400c-9293-e935e606a678)
 
 * 유니티 에디터의 Game 창이 일정 크기보다 작으면 Atlas 및 Gif 결과물이 회색으로 변하게 됩니다.
 
@@ -105,7 +105,7 @@ SPUM은 제작한 캐릭터를 이미지 및 Gif 파일 형식으로 추출할 �
 
 Game 창의 크기를 늘린 후 다시 추출하면 정상적으로 동작하는 것을 확인할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/07a0bc93-28ce-45e3-9837-584d6a3f7d14)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/6b292b83-037f-4390-b937-1a0d5341e72b)
 
 
 ***
@@ -123,31 +123,31 @@ SPUM을 통해 만든 캐릭터는 Export를 통해 Package 형식으로 추출�
 
 1) SPUM 캐릭터를 불러오기 위해 유니티 프로젝트에서 [Import Package->Custom Package] 를 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/42bc28cd-d39e-4fab-80ab-3df1763870e7)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/2a0c2fb5-91df-4501-b6b5-c619023b53fa)
 
 2) 폴더에서 저장된 SPUM 캐릭터를 선택합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/d5f15cfe-c1c0-4694-a302-fca67d3476de)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/c8be6f5a-d032-4985-a4fc-fd71efcd9777)
 
 3) Import Unity Package 창이 뜨면 ‘Import’ 를 눌러 추가해줍니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/f3497128-bc5c-4621-bf57-ff1ebc6ac981)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/3a6a2ca3-3a48-427e-bc58-1221c184d438)
 
 4) 프로젝트에 필요한 요소들 및 캐릭터 프리팹이 추가되었음을 확인할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/0b194ab0-de40-4eb9-a583-e0caa29b1491)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/0d18689d-0fbf-4476-8a22-ddedd958aa29)
 
 5) 추가한 프리팹 조작을 위한 스크립트를 작성해보겠습니다.
 
 프로젝트에서 [Create->C# Script] 로 새로운 C# 스크립트를 생성합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6ad45614-3150-4498-83a1-df552ded8a49)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/89335a35-062a-4f97-a14d-b4a6645e5da3)
 
 6) 파일명은 ‘move_test’로 설정하였습니다.
 
 용도에 맞게 원하는 이름으로 설정하셔도 됩니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/f283fbee-8980-432c-a1e1-f1ad6b65eb53)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/271ca81a-411b-48e2-90b5-c2851fddf900)
 
 7) 간단한 이동 및 공격을 테스트하기 위한 소스를 작성했습니다.
 
@@ -156,7 +156,6 @@ SPUM을 통해 만든 캐릭터는 Export를 통해 Package 형식으로 추출�
 `using System.Collections;`
 `using System.Collections.Generic;`
 `using UnityEngine;`
-
 `public class move_test : MonoBehaviour`
 `{`
     `private Animator animator;`
@@ -201,19 +200,19 @@ SPUM을 통해 만든 캐릭터는 Export를 통해 Package 형식으로 추출�
 
 캐릭터 프리팹 내부의 ‘UnitRoot’ 를 선택해줍니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3436d2b9-7ddb-43d0-9beb-07b421c5212d)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/7766b36f-e789-4b04-b92c-ed7eb234d56d)
 
 9) ‘UnitRoot’ 의 Inspector 내부에 캐릭터 조작을 위한 C# 코드를 삽입합니다.
 
 작성한 스크립트인 ‘move_test’ 를 Drag&Drop 하여 추가해줍니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/abea72d2-c3cc-4579-8935-62d3716e9bb8)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/24518504-1435-4fe3-8138-4aa41728794c)
 
 10) 프로젝트를 실행 후 조작을 통해 이동 및 공격이 동작함을 확인할 수 있습니다.
 
 위와 같은 방식을 응용하여 SPUM 캐릭터를 다양하게 활용할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e0a3aee8-ce28-4a7a-8a46-61f8a52477ec)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/7a581a61-d8b5-4abf-b889-c896bb568024)
 
 
 ***
@@ -231,7 +230,7 @@ SPUM을 통해 만든 캐릭터를 Export를 통해 Atlas 및 Gif 형식으로 �
 
 1) 유니티 에디터에 생성한 캐릭터 Atlas 를 삽입합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e019c49f-627a-41e9-9989-df62626d1c42)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a12f1298-8508-43ba-854f-186b98a726c3)
 
 2) 삽입한 Atlas 의 Inspector 창에서 필요한 속성값을 변경하겠습니다.
 
@@ -239,57 +238,57 @@ SPUM을 통해 만든 캐릭터를 Export를 통해 Atlas 및 Gif 형식으로 �
 
 ‘Sprite Mode’ 속성값을 ‘Sprite Mode’ 로 설정합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2f6ec712-bf48-49e0-83bf-be7e659e11de)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/ce5c603a-0a99-4cf7-8dda-8a39a284043b)
 
 3) ‘Sprite Editor’ 를 클릭하여 진입합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/77185ead-04f5-4222-9d71-2396adfbfb28)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/2fda43d3-f58b-4b20-9c6a-d33be64d9293)
 
 4) 변경 사항이 적용되어있지 않을 시, 다음과 같은 팝업창이 출력됩니다.
 
 ‘Apply’ 를 클릭하여 적용합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/103bb371-9846-47da-9af8-0f7915404180)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/db20355a-c1d5-431e-82aa-cd1a3546ba44)
 
 5) ‘Sprite Editor’ 창이 실행되면 ‘Slice’ 메뉴를 클릭합니다.
 
 이후 ‘Type’ 속성값을 ‘Grid by Cell Count’ 로 설정합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/1cca689e-110d-4117-beb8-74ca773559bb)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/5ead2826-69e6-42d6-924f-51c62cd1561b)
 
 6) ‘Type’ 속성값을 변경 후 ‘Column & Row’ 값을 각각 4로 지정합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6ecc37db-cc7e-44e4-a4c4-12c95652a0ac)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/ec4b0473-74c6-4ecd-82c1-114bdc4f88a4)
 
 7) 캐릭터의 기준점을 설정해주기 위해 ‘Pivot’ 의 속성값을 ‘Cutrom’ 으로 설정합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/d2cdc597-4c26-44b1-86f3-23c15459625d)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/86da56ae-9fd8-44ed-ba79-963df1bdf3b7)
 
 8) ‘Custom Pivot’ 의 수치를 적절히 입력합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/8280d23a-6df0-4ef3-8271-63db1aeb4882)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/2f6020b0-52ed-4b67-9ece-6f46499ea883)
 
 9) 모든 설정을 마친 후 ‘Slice’ 버튼을 눌러 이미지를 분리합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2d95b451-a9ce-4a0e-af5f-1a16a6eee967)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/5f3ac2db-5b7d-41d8-b64c-aaf098a8b248)
 
 10) 이미지가 영역별로 나뉘어진 것을 확인할 수 있습니다.
 
 각 영역을 선택해 개별적으로 Pivot 위치를 조절할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e133f49b-20b8-44a0-b406-ffc19426443c)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/77947cf1-0df0-4be7-b9b6-8d9d4ac55240)
 
 11) Atlas 의 영역 분할을 살펴본 후, ‘Apply’ 를 클릭하여 변경사항을 저장합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/802138ec-4e28-497a-a149-8f8325e1befc)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a6da5b68-bee0-4aa7-a3cc-cebb22434049)
 
 12) 유니티 에디터 상의 ‘Scene’ 내부에 적용할 Atlas 를 Drag & Drop 합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4818cbf4-011a-4ff5-a38c-40bb1326b04b)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/ddd411c6-67d4-4841-bdf7-a6359f98ccb1)
 
 13) 파일 이름을 설정하여 저장합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/63aad056-1565-4112-80ae-70f111201dab)
+[image](https://github.com/soonsoon2/SPUM/assets/25531159/21a35274-0279-4439-b70d-01dd4df6e388)
 
 14) 애니메이션 관련 파일이 생성된 것을 살펴볼 수 있습니다.
 
@@ -297,7 +296,7 @@ SPUM을 통해 만든 캐릭터를 Export를 통해 Atlas 및 Gif 형식으로 �
 
 해당 방법을 응용하여 원하는 Atlas 를 애니메이션화 하여 활용할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2e2aa00c-fb23-4996-993c-21b1228348a2)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/21461e39-4962-48c6-8981-e37f5be276d2)
 
 ***
 
