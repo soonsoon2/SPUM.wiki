@@ -2,13 +2,10 @@
 
 **1. SPUM 확장팩 적용에 앞서서**
 
-유니티 에셋 스토어에서 구매한 SPUM 확장팩은 유니티 에디터에서 활용이 가능합니다.
-
-어셋에 포함되어 있는 프리팹은 원하는 유니티 프로젝트에 바로 추가하여 활용이 가능합니다.
-
-하지만 SPUM 유닛 제작을 위한 리소스로 활용하려면 SPUM 본품이 필요합니다.
-
-SPUM을 구매하고 싶으신 분들은 [SPUM 구매] 를 참조하십시오.
+유니티 에셋 스토어에서 구매한 SPUM 확장팩은 유니티 에디터에서 활용이 가능합니다.  
+어셋에 포함되어 있는 프리팹은 원하는 유니티 프로젝트에 바로 추가하여 활용이 가능합니다.  
+하지만 SPUM 유닛 제작을 위한 리소스로 활용하려면 SPUM 본품이 필요합니다.  
+SPUM을 구매하고 싶으신 분들은 [SPUM 구매](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EA%B5%AC%EB%A7%A4)를 참조하십시오.  
 
 
 **2. SPUM 확장팩 적용하기**
@@ -30,11 +27,8 @@ SPUM을 구매하고 싶으신 분들은 [SPUM 구매] 를 참조하십시오.
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/b3a36797-fec4-4f8e-be6c-617bb049ad48)
 
-4) 구매 목록에서 구매한 SPUM 확장팩을 선택합니다.
-
-이후 하단에 ‘Download’ 버튼이 활성화 됩니다.
-
-‘Download’ 버튼을 눌러서 임포트를 시키기 위한 준비를 합니다.
+4) 구매 목록에서 구매한 SPUM 확장팩을 선택합니다.  
+이후 하단에 ‘Download’ 버튼이 활성화 됩니다. ‘Download’ 버튼을 눌러서 임포트를 시키기 위한 준비를 합니다.
 
 
 5) ‘Download’ 가 완료되면 ‘Import’ 를 통해서 유니티 프로젝트에 추가해 줄 수 있습니다.
@@ -44,8 +38,7 @@ SPUM을 구매하고 싶으신 분들은 [SPUM 구매] 를 참조하십시오.
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/f7a69666-6b38-4630-923f-3570e0ce065b)
 
 
-6) Import Unity Package 창이 뜨면 추가될 리소스를 확인합니다.
-
+6) Import Unity Package 창이 뜨면 추가될 리소스를 확인합니다.  
 이후 우측 하단의 ‘Import’ 버튼을 눌러서 임포트 과정을 진행합니다.
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/da284ada-d912-427d-bba6-a9e11c77a93a)
@@ -58,7 +51,7 @@ SPUM을 구매하고 싶으신 분들은 [SPUM 구매] 를 참조하십시오.
 
 8) 추가된 폴더 내부 다양한 프리팹들을 프로젝트에 적용할 수 있습니다.
 
-- . 확장팩에 따라 폴더명이 다릅니다. [ex) 언데드팩 프리팹 폴더명 – MonsterUndeadPrefabs]
+- 확장팩에 따라 폴더명이 다릅니다. [ex) 언데드팩 프리팹 폴더명 – MonsterUndeadPrefabs]
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/77fba16b-d2ab-408e-9bf1-9f5b1247df02)
 
@@ -67,14 +60,12 @@ SPUM을 구매하고 싶으신 분들은 [SPUM 구매] 를 참조하십시오.
 SPUM의 설치는 [SPUM 사용 환경구축] 을 참고하십시오.
 
 
-10) SPUM 혹은 확장팩이 추가로 설치된 이후 Resources 를 재설치하는 과정이 필요합니다.
-
+10) SPUM 혹은 확장팩이 추가로 설치된 이후 Resources 를 재설치하는 과정이 필요합니다.  
 [Assets->SPUM->Scene] 내부 ‘SPUM_Scene’ 으로 이동합니다.
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/4460c200-5745-419f-953c-776754ddcc5f)
 
-11) 기존 SPUM 환경이 구축되어 있었다면, SPUM_Manager 의 Inspecter 내부 ‘Reinstall Resources Data’를 눌러 리소스를 재설치합니다.
-
+11) 기존 SPUM 환경이 구축되어 있었다면, SPUM_Manager 의 Inspecter 내부 ‘Reinstall Resources Data’를 눌러 리소스를 재설치합니다.  
 SPUM 최초 실행시 ‘Install Resources Data’ 버튼을 눌러줍니다.
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/796debdc-1aea-433c-87cb-18eff4a29222)
