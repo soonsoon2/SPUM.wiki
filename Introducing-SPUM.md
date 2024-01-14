@@ -21,7 +21,7 @@ https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188
 
 # License
 
-**1. About SPUM Paid Licenses**
+### **1. About SPUM Paid Licenses**
 
 Resources created using the SPUM paid version are available for commercial use.
 
@@ -30,7 +30,7 @@ However, currently, the SPUM is exclusively for Unity Editor and cannot be used 
 
 In addition, a separate license agreement must be entered into for use.
 
-**2. SPUM Free License Guide**
+### **2. SPUM Free License Guide**
 
 Resources created using the free version of SPUM are not available for commercial use.
 The free version is a license provided for individual learning and test production
@@ -42,14 +42,15 @@ Contact
 
 # Free Version
 
-1. Before we go any further
+### 1. Before we go any further
 
 The free version of SPUM is distributed to individual users/students/amateur developers for the SPUM experience.
 [[Explore free SPUM ](https://www.soonsoon.co/docs/intoroduce/licence-free/)[licenses](https://www.soonsoon.co/docs/spum/spum-end-user-license-agreement/)]
 
-2. Download the free version of SPUM and build your environment
+### 2. Download the free version of SPUM and build your environment
 
 1) Access the link below for downloading the free version of SPUM.
+
 Link to SPUM free version – https://github.com/soonsoon2/SPUM/releases/tag/free
 
 2) Click ‘SPUM_1.0.2._Free.unitypackage’ to download.
