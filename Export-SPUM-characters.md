@@ -137,48 +137,51 @@ You can set the name to suit your purpose.
 Using the sources below, you can experience the attack by clicking Move through the arrow keys, Z.
 
 
-`using System.Collections;`
-`using System.Collections.Generic;`
-`using UnityEngine;`
-`public class move_test : MonoBehaviour`
-`{`
-    `private Animator animator;`
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
 
-    `private void Awake(){`
-        `animator = GetComponent<Animator>();`
-    `}`
+public class move_test : MonoBehaviour
+{
+    private Animator animator;
+
+    private void Awake(){
+        animator = GetComponent<Animator>();
+    }
     
-    `// Start is called before the first frame update`
-    `void Start()`
-    `{`
+    // Start is called before the first frame update
+    void Start()
+    {
         
-    `}`
+    }
 
-    `// Update is called once per frame`
-    `void Update()`
-    `{`
-        `float moveX = Input.GetAxis("Horizontal");`
-        `float moveY = Input.GetAxis("Vertical");`
+    // Update is called once per frame
+    void Update()
+    {
+        float moveX = Input.GetAxis("Horizontal");
+        float moveY = Input.GetAxis("Vertical");
 
-        `Vector3 moveVector = new Vector3(moveX, moveY, 0f);`
+        Vector3 moveVector = new Vector3(moveX, moveY, 0f);
 
-        `transform.Translate(moveVector.normalized*Time.deltaTime*5f);`
+        transform.Translate(moveVector.normalized*Time.deltaTime*5f);
 
-        `if (moveX!=0||moveY!=0)`
-        `{`
-            `animator.SetFloat("RunState", 0.5f );`
-        `}`
-        `else`
-        `{`
-            `animator.SetFloat("RunState", 0 );`
-        `}`
+        if (moveX!=0||moveY!=0)
+        {
+            animator.SetFloat("RunState", 0.5f );
+        }
+        else
+        {
+            animator.SetFloat("RunState", 0 );
+        }
        
-        `if (Input.GetKeyDown(KeyCode.Z))`
-        `{`
-            `animator.SetTrigger("Attack");`
-        `}`
-    `}`
-`}`
+        if (Input.GetKeyDown(KeyCode.Z))
+        {
+            animator.SetTrigger("Attack");
+        }
+    }
+}
+```
 
 
 8) Then, we placed the character prefab in Scene to check the actual operation.
