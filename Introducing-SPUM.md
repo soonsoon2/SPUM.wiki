@@ -14,7 +14,8 @@ SPUM is currently being produced and sold exclusively for Unity Asset.
 Officially available only through the Unity Asset Store.
 
 **Unity Asset Store**
-Link to Purchase : : https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715
+Link to Purchase  
+https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715
 
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/cb7a6dc7-c692-4d4f-9a74-35424b6f558e)
 
@@ -39,12 +40,15 @@ In addition, a separate license agreement must be entered into for use.
 Contact
 [soonsoon@soonsoons.com](mailto:soonsoon@soonsoons.com)
 
-#Free Version
+# Free Version
+
 1. Before we go any further
+
 The free version of SPUM is distributed to individual users/students/amateur developers for the SPUM experience.
 [[Explore free SPUM ](https://www.soonsoon.co/docs/intoroduce/licence-free/)[licenses](https://www.soonsoon.co/docs/spum/spum-end-user-license-agreement/)]
 
 2. Download the free version of SPUM and build your environment
+
 1) Access the link below for downloading the free version of SPUM.
 Link to SPUM free version – https://github.com/soonsoon2/SPUM/releases/tag/free
 
