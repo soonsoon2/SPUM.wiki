@@ -40,20 +40,17 @@ Press the ‘Import’ button to add an extension pack to the Unity project.
 6) When the ‘Import Unity Package’ window appears, check the resources to be added.
 Then press the ‘Import’ button on the lower right to proceed with the import process.
 
-
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/da284ada-d912-427d-bba6-a9e11c77a93a)
 
 7) Once added, you can check the SPUM folder and expansion pack resources in Unity’s project folder as shown below.
 
-
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/aa7878f2-cf17-4b4a-99be-3785bdf7e223)
 
 8) You can apply various prepabs inside the added folder to your project.
 
 *. Folder names vary depending on the expansion pack. [ex) Undead Pack Prefab Folder Name – Monster Undead Prefabs]
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9f8cfb8f-19af-4f57-9c3c-037202392fc6)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/77fba16b-d2ab-408e-9bf1-9f5b1247df02)
 
 9) Let’s take a look at the process of building units with expansion pack resources using SPUM.
 For installation of SPUM, see Building a SPUM Usage Environment.
@@ -62,23 +59,24 @@ For installation of SPUM, see Building a SPUM Usage Environment.
 10) The process of reinstalling Resources after additional SPUM or expansion packs are installed is required.
 Go to [Assets->SPUM->Scene] Internal ‘SPUM_Scene’.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c7da1996-db85-4c1b-99d6-44bf5c38ba20)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/4460c200-5745-419f-953c-776754ddcc5f)
 
 11) If you have an existing SPUM environment, click ‘Reinstall Resources Data’ inside the Inspector in SPUM_Manager to reinstall the resources.
+
 If this is the first SPUM run, press the ‘Install Resources Data’ button.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/d1d9716a-f8f7-4228-b285-66839109d1ad)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/796debdc-1aea-433c-87cb-18eff4a29222)
 
 12) If you look at the internal resources after running ‘SPUM_Scene’, you can see that the expansion pack is well applied.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/03856b6f-0437-4498-b807-89f070477358)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f18291d2-9433-451c-98b5-8127b882ff36)
 
 ***
 
 
 # 2D Retro Heroes
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2603a773-4657-4c7c-9e20-fbdfeee04b71)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/956fe235-ae48-4a95-84e6-2a1f608d947b)
 
 [https://assetstore.unity.com/packages/2d/characters/2d-retro-heroes-spum-premium-addon-pack-192747](https://assetstore.unity.com/packages/2d/characters/2d-retro-heroes-spum-premium-addon-pack-192747)
 
@@ -88,7 +86,7 @@ If this is the first SPUM run, press the ‘Install Resources Data’ button.
 
 # 2D Monster Undead
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/99afe51d-5bac-4551-bc07-e4274eca9711)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/17b67f1c-708a-4632-af58-036720b4557c)
 
 [https://assetstore.unity.com/packages/2d/characters/2d-monster-undead-spum-premium-addon-pack-200884](https://assetstore.unity.com/packages/2d/characters/2d-monster-undead-spum-premium-addon-pack-200884)
 
@@ -98,7 +96,7 @@ The 2D Monster Undead Pack is a great unit package for 2D gaming.
 
 # 2D Monster Orc
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c6ed22c6-9bf9-4d28-9f2d-08e193f8abb1)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/37851345-4032-4e1d-9fb5-2357b0defb94)
 
 [https://assetstore.unity.com/packages/2d/characters/2d-monster-orc-spum-premium-addon-pack-197211](https://assetstore.unity.com/packages/2d/characters/2d-monster-orc-spum-premium-addon-pack-197211)
 
@@ -108,7 +106,7 @@ The 2D Monster Orc Pack is a great unit package for 2D game production
 
 # 2D Elf Heroes
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c62cedd2-32ef-46b8-b591-6df7b93c7391)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/3049727d-474c-488d-b20b-0943a3953525)
 
 [https://assetstore.unity.com/packages/2d/characters/2d-elf-spum-premium-addon-pack-217136](https://assetstore.unity.com/packages/2d/characters/2d-elf-spum-premium-addon-pack-217136)
 
@@ -118,7 +116,7 @@ The 2D Elf Pack is a great unit package for 2D game production.
 
 # Pixel Units Basic
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4c298563-675c-477f-bce0-ec7b45f8eb84)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/d771885b-bd20-44d4-a0ff-26996ee878c2)
 
 [https://assetstore.unity.com/packages/2d/characters/pixel-units-spum-bundle-pack-basic-192104](https://assetstore.unity.com/packages/2d/characters/pixel-units-spum-bundle-pack-basic-192104)
 
