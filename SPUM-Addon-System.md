@@ -15,16 +15,16 @@ If you would like to purchase SPUM, please refer to [[purchase](https://www.soon
 
 1) Select and purchase the desired expansion pack.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/45d671af-3a02-4aa7-88bc-ffdcc6004248)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/e9fb414f-da75-4fb9-bb01-86f466fcc66c)
 
 2) Run the Unity project to leverage the expansion pack.
 In the Unity Editor, enter [Windows -> Package Manager].
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9a65360c-a8d8-4cd4-a0ba-d619fcabd334)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/e4e1dad8-ef9a-4246-86ed-e4e9fe859c6b)
 
 3) Press the Packages button in the upper left corner to select ‘My Assets’ where you can view the list of my purchased assets.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/eaa71d35-046d-43cd-953d-504f0ebc79f8)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b3a36797-fec4-4f8e-be6c-617bb049ad48)
 
 4) Select the SPUM expansion pack you purchased from the purchase list.
 The ‘Download’ button is then activated at the bottom.
@@ -34,18 +34,18 @@ Press the ‘Download’ button to prepare for import.
 5) Once ‘Download’ is complete, you can add it to the Unity project through ‘Import’.
 Press the ‘Import’ button to add an extension pack to the Unity project.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/ae8957ee-86e3-402f-a3b8-eaa9fdf0840b)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f7a69666-6b38-4630-923f-3570e0ce065b)
 
 
 6) When the ‘Import Unity Package’ window appears, check the resources to be added.
 Then press the ‘Import’ button on the lower right to proceed with the import process.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9ef76385-1d75-40d9-8434-8683e290e3ab)
+
 
 
 7) Once added, you can check the SPUM folder and expansion pack resources in Unity’s project folder as shown below.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/8ddfa1af-934e-47e2-8e24-7f442cf45379)
+
 
 
 8) You can apply various prepabs inside the added folder to your project.
