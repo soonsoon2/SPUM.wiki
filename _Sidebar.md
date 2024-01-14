@@ -16,11 +16,13 @@
 
 
 ## How to use
-* [How to run](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#how-to-run)  
-* [Tribe Setting](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#tribe-setting)  
-* [Class Setting](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#class-setting)  
-* [Appearance Settings](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#appearance-settings)  
+* [How to run](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#how-to-run)
+* [Tribe Setting](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#tribe-setting)
+* [Class Setting](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#class-setting)
+* [Appearance Settings](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#appearance-settings)
 * [Animation](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#animation)
+* [SAVE & MODIFICATION](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#save--modification)
+* [SAMPLE SCENE](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#sample-scene)
 
 
 ## Export Chracters
