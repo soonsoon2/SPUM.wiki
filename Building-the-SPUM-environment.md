@@ -70,6 +70,7 @@ Press the ‘Import’ button to add SPUM to the Unity project.
 
 
 7) Once added, you can check the SPUM folder and resources in Unity’s project folder as shown below.
+
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/7fc0b2f2-eff8-4118-9732-2f386cdd3388)
 
 
