@@ -36,58 +36,53 @@ However, it is officially used in the Editor environment of the platform, so it 
 1) In the Unity Editor, create a new project to install SPUM.
 If you are adding SPUM to an existing project, you do not need to create a new project.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/56de3893-111d-4608-9de6-f02a4ad4aa86)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f76f9ca5-0e02-4bcf-ba58-891102cd933c)
 
 
 
 2) In the Unity Editor, enter [Windows – Package Manager].
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3b4fbb11-a4a7-48d0-8612-9c72660559e7)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f2b5785d-c2d3-4a03-b771-492750a7b0e6)
 
 
 3) Press the ‘Packages’ button in the upper left corner to select ‘My Assets’ where you can view the list of my purchased assets.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/ef184aa4-0ba5-4523-83ec-e61142ee17f1)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/8654f545-b3a6-498e-86e1-ef9873ce6801)
 
 
 
 4) Select [2D Pixel Unit Maker – SPUM] from the purchase list. This activates the ‘Download’ button in the lower right.
 Press the ‘Download’ button to prepare for import.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3c34e50b-634d-46ae-99db-35c2e2152d31)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/76574543-6272-4295-963f-13fee60c1125)
 
 
 
 5) Once ‘Download’ is complete, you can add it to the Unity project through ‘Import’.
 Press the ‘Import’ button to add SPUM to the Unity project.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2d5ea528-c54b-4eb4-bb5e-f8a3f4cd1ccf)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f24466e4-6ef9-4db6-afeb-d1d377cb993e)
 
 
 6) When the ‘Import Unity Package’ window appears, check the resources to be added and press the ‘Import’ button in the lower right to proceed with the import process.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/962ec9e7-e0e7-4454-86ba-ccf70ead803a)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f0dda2d2-3c30-4335-bae2-eb7b682b2787)
 
 
 7) Once added, you can check the SPUM folder and resources in Unity’s project folder as shown below.
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4cee4b25-3db8-4983-96e5-17f6f1e90190)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/7fc0b2f2-eff8-4118-9732-2f386cdd3388)
 
 
 8) To use SPUM, you must run the [SPUM-Scene-SPUM_Scene] scene file.
 Open the scene.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/279eb20c-3035-4249-bade-16f4e88549dc)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/0f690f39-a780-4da1-99ce-2b8e95af9826)
 
 
 9) When you open ‘SPUM_Scene’, the object ‘SPUM_Manager’ is visible on the Hierarchy tab.
 When you select that object, you will see the warning message “You need to install SPUM Sprite Data by below install buttons” printed on the ‘SPUM_Manager’ component.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/8f30c67a-c7c1-4f0b-b226-ad08dfe2f9d8)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b7b77c28-8a0a-4cfb-83f4-8cbbc63e5f45)
 
 
  Press the ‘Install Resources Data’ button to install the initial resource environment required for SPUM use.
@@ -100,5 +95,4 @@ Therefore, we recommend that you click the “2D” tab in the thin window to se
 
  To use SPUM, the required resources must be located within the [Assets-Resources-SPUM folder]. If these data are lost, it may not be possible to create and save characters correctly. You can identify the problem through the log messages in the SPUM_Manager or Unity Console window.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6e4d8cc5-2114-4d41-9616-787466e22964)
-
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/1dd9b029-0ccc-4871-9eb8-e83e50046e65)
