@@ -58,14 +58,18 @@ Then click ‘Import’ to add the file.
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/67d52b10-8b84-4608-815b-ab21bd8c92c5)
 
 4) Double-click and run ‘SPUM_Scene’ in the [Asset->SPUM->Scene] path.
+
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/71dfcaf6-9dbb-4b5f-b4e2-da221cbf6cb6)
 
 5) Select ‘SPUM_Manager’ inside Hierarchy of ‘SPUM_Scene’.
+
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/ad7b304a-1be0-40e5-bda8-06d4bd946da3)
 
 6) Click ‘Install Resources Data’ inside the Inspector to load the initial resource.
+
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/33c0ce11-987e-4822-ac58-90d3a3a11d11)
 
 7) When you run this scene, you can see that the free version of SPUM is functioning
+
 ![image](https://github.com/soonsoon2/SPUM/assets/25531159/17a48302-d3a7-4ccf-955d-40e53b867ceb)
 
