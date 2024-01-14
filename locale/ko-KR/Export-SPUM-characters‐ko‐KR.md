@@ -153,48 +153,51 @@ SPUM을 통해 만든 캐릭터는 Export를 통해 Package 형식으로 추출�
 
 아래의 소스를 활용하면 방향키를 통한 이동, Z를 클릭하여 공격을 체험할 수 있습니다.
 
-`using System.Collections;`
-`using System.Collections.Generic;`
-`using UnityEngine;`
-`public class move_test : MonoBehaviour`
-`{`
-    `private Animator animator;`
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
 
-    `private void Awake(){`
-        `animator = GetComponent<Animator>();`
-    `}`
+public class move_test : MonoBehaviour
+{
+    private Animator animator;
+
+    private void Awake(){
+        animator = GetComponent<Animator>();
+    }
     
-    `// Start is called before the first frame update`
-    `void Start()`
-    `{`
+    // Start is called before the first frame update
+    void Start()
+    {
         
-    `}`
+    }
 
-    `// Update is called once per frame`
-    `void Update()`
-    `{`
-        `float moveX = Input.GetAxis("Horizontal");`
-        `float moveY = Input.GetAxis("Vertical");`
+    // Update is called once per frame
+    void Update()
+    {
+        float moveX = Input.GetAxis("Horizontal");
+        float moveY = Input.GetAxis("Vertical");
 
-        `Vector3 moveVector = new Vector3(moveX, moveY, 0f);`
+        Vector3 moveVector = new Vector3(moveX, moveY, 0f);
 
-        `transform.Translate(moveVector.normalized*Time.deltaTime*5f);`
+        transform.Translate(moveVector.normalized*Time.deltaTime*5f);
 
-        `if (moveX!=0||moveY!=0)`
-        `{`
-            `animator.SetFloat("RunState", 0.5f );`
-        `}`
-        `else`
-        `{`
-            `animator.SetFloat("RunState", 0 );`
-        `}`
+        if (moveX!=0||moveY!=0)
+        {
+            animator.SetFloat("RunState", 0.5f );
+        }
+        else
+        {
+            animator.SetFloat("RunState", 0 );
+        }
        
-        `if (Input.GetKeyDown(KeyCode.Z))`
-        `{`
-            `animator.SetTrigger("Attack");`
-        `}`
-    `}`
-`}`
+        if (Input.GetKeyDown(KeyCode.Z))
+        {
+            animator.SetTrigger("Attack");
+        }
+    }
+}
+```
 
 8) 이어서 실제 조작확인을 위하여 캐릭터 프리팹을 Scene 에 배치하였습니다.
 
@@ -288,7 +291,7 @@ SPUM을 통해 만든 캐릭터를 Export를 통해 Atlas 및 Gif 형식으로 �
 
 13) 파일 이름을 설정하여 저장합니다.
 
-[image](https://github.com/soonsoon2/SPUM/assets/25531159/21a35274-0279-4439-b70d-01dd4df6e388)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/21a35274-0279-4439-b70d-01dd4df6e388)
 
 14) 애니메이션 관련 파일이 생성된 것을 살펴볼 수 있습니다.
 
