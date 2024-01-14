@@ -21,7 +21,6 @@ SPUM 은 다음의 플랫폼의 유니티 에디터를 지원합니다.
 * - WebGL Web
 * - Android & iOS Mobile
 
-< It is compatible with many other platforms.>
 
 그 밖에도 여러 플랫폼과 호환이 됩니다. 다만, 공식적으로 해당 플랫폼의 Editor 환경에서 사용하는 것이므로, SPUM 의 에디터 기능을 빌드하여 그대로 사용할 수 있다는 것이 아닙니다.
 SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, Build 후에는 대부분의 기능을 사용할 수 없습니다.
