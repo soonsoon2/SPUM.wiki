@@ -39,18 +39,18 @@ SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, B
 
 기존 프로젝트에 SPUM 을 추가하는 경우에는 신규 프로젝트를 생성하실 필요가 없습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/56de3893-111d-4608-9de6-f02a4ad4aa86)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f76f9ca5-0e02-4bcf-ba58-891102cd933c)
 
 
 
 2) 유니티 에디터에서 [Windows -> Package Manager] 로 들어갑니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3b4fbb11-a4a7-48d0-8612-9c72660559e7)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f2b5785d-c2d3-4a03-b771-492750a7b0e6)
 
 
 3) 좌측 상단의 ‘Packages’ 버튼을 눌러서 내가 구매한 어셋 목록을 볼 수 있는 ‘My Assets’ 을 선택합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/ef184aa4-0ba5-4523-83ec-e61142ee17f1)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/8654f545-b3a6-498e-86e1-ef9873ce6801)
 
 
 
@@ -58,7 +58,7 @@ SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, B
 
 ‘Download’ 버튼을 눌러서 임포트를 시키기 위한 준비를 합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3c34e50b-634d-46ae-99db-35c2e2152d31)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/76574543-6272-4295-963f-13fee60c1125)
 
 
 
@@ -66,19 +66,19 @@ SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, B
 
 ‘Import’ 버튼을 눌러서 유니티 프로젝트에 SPUM 을 추가합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2d5ea528-c54b-4eb4-bb5e-f8a3f4cd1ccf)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f24466e4-6ef9-4db6-afeb-d1d377cb993e)
 
 
 
 6) ‘Import Unity Package’ 창이 뜨면 추가될 리소스를 확인한 뒤에 우측 하단의 ‘Import’ 버튼을 눌러서 임포트 과정을 진행합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/962ec9e7-e0e7-4454-86ba-ccf70ead803a)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f0dda2d2-3c30-4335-bae2-eb7b682b2787)
 
 
 
 7) 추가가 완료되면 다음과 같이 유니티의 프로젝트 폴더에서 SPUM 폴더와 리소스들을 확인하실 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4cee4b25-3db8-4983-96e5-17f6f1e90190)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/7fc0b2f2-eff8-4118-9732-2f386cdd3388)
 
 
 
@@ -86,7 +86,7 @@ SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, B
 
 해당 씬을 오픈합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/279eb20c-3035-4249-bade-16f4e88549dc)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/0f690f39-a780-4da1-99ce-2b8e95af9826)
 
 
 
@@ -96,7 +96,7 @@ SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, B
 
 ‘Install Resources Data’ 버튼을 눌러서 스펌 사용을 위해서 필요한 초기 리소스 환경을 설치합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/8f30c67a-c7c1-4f0b-b226-ad08dfe2f9d8)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b7b77c28-8a0a-4cfb-83f4-8cbbc63e5f45)
 
 
 10) SPUM 리소스 설치가 완료되었습니다. 이제 SPUM 을 사용하기 위하여 몇가지 확인이 필요합니다.
@@ -105,5 +105,5 @@ SPUM 의 대부분의 기능은 Unity Editor 상에서 사용이 가능하며, B
 
 - SPUM 을 사용하기 위해서는 Assets/Resources/SPUM 폴더내에 필수 리소스들이 위치하고 있어야 합니다.해당 데이터들이 유실되는 경우 올바르게 캐릭터 생성 및 저장이 불가능 할 수 있습니다.SPUM_Manager 나 유니티 Console 창에 나오는 로그 메시지를 통해 해당 문제를 파악할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6e4d8cc5-2114-4d41-9616-787466e22964)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/1dd9b029-0ccc-4871-9eb8-e83e50046e65)
 
