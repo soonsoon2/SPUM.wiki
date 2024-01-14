@@ -12,13 +12,13 @@
 
 1) [Assets->SPUM->Scene] 경로의 ‘SPUM_Scene.unity’ 씬을 실행합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/56a82500-e9da-4972-bb7b-2a1545e3f45c)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f09b940d-10d1-4d1a-9395-2be429f7f02d)
 
 
 
 2) 실행을 시키면 아래와 같이 SPUM 이 동작하는 모습을 볼 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/eaff21a0-6cad-42c7-b6e9-811a0aec008e)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/d8428cd3-3237-4ba4-a4fb-681221418392)
 
 
 
@@ -42,12 +42,12 @@ SPUM 화면의 사람모양 아이콘 ‘종족선택’ 을 클릭하여 종족
 
 1) 종족선택 버튼을 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/b487be74-be3f-4518-b94e-9ac45131c0d0)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a188e9dd-8945-4026-96c2-cdb5048f6e15)
 
 
 2) 원하는 종족을 선택합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/fab2de2c-d7a2-40c2-8f26-e13b53cebb90)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b685e9a4-56ad-4251-b714-5105246ad021)
 
 
 
@@ -64,14 +64,14 @@ SPUM 내부 병과선택 기능을 통해 기마병을 설정할 수 있습니�
 
 1) 병과선택 버튼을 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/31f07a6a-5c89-4a5a-901e-41a780b980cf)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/78950650-f55f-4774-9da2-49cdfc55ae41)
 
 
 2) 원하는 탈것을 선택합니다.
 
 휴지통 아이콘을 선택하여 탈것을 해제할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2de85cdc-cb36-40cb-9e47-d65a984d45e1)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/72e4cc20-99b3-400b-92be-242b58666e4d)
 
 
 # SPUM 캐릭터 외형 설정
@@ -84,7 +84,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 외형은 SPUM UI 우측 영역의 버튼들을 통해 설정할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/caff3fa2-8cbb-4393-b475-01942cae0b3d)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/0b702727-2278-4c5a-8b03-6f7c7ff6a81d)
 
 좌측 상단부터 **[눈, 머리, 수염, 모자, 상의, 하의, 견갑, 망토, 왼손무기, 오른손무기]** 그리고 랜덤버튼과 아이템 리셋으로 구성되어 있습니다.
 
@@ -97,7 +97,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 캐릭터의 머리 설정을 위해 머리부분 아이콘을 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e12d11f7-e948-496a-98d8-dbf7764977d8)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/313bbb5b-b1ae-44c5-9786-78157816dfcb)
 
 
 2) 머리 스타일 결정
@@ -106,14 +106,14 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 설정한 머리를 해제하고 싶다면 왼쪽 상단의 ‘휴지통’ 아이콘을 클릭하면 됩니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/78795b9b-7e53-4678-a148-8a2539574e46)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a6419348-9244-420e-838f-3163f231a443)
 
 
 머리 선택창 상단의 버튼은 버전 및 확장팩에 따른 분류입니다.
 
 선택에 따라 원하는 카테고리의아이템만 살펴볼 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9d400941-5cf3-488c-a2aa-f74c89d22c04)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b4562940-0b10-4ccf-9342-a6f6a3e8a956)
 
 
 3) 머리 색상 결정
@@ -124,14 +124,14 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 ‘C’ 버튼을 눌러 색상 변경창을 호출합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/a4bd8a67-cf99-4601-a605-8c22b3aee705)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/12916557-3896-46db-bdfe-27c9c5d5e5c9)
 
 
 변경창에서 원하는 색상을 선택하여 머리 색상을 변경합니다.
 
 이외의 다른 요소들도 동일한 방법으로 색상을 변경할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/fe873182-df66-47fb-bf02-540c3e41f465)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f5f2ec44-9422-4530-8dd5-9f90262d8f22)
 
 
 4) 랜덤요소 활용
@@ -144,7 +144,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 이외의 다른 요소들도 동일한 방법으로 랜덤으로 구성 요소를 변경할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/0937cddf-05dd-480a-a557-0952b66ec54d)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/5b0a3cef-7549-4f90-a4a9-e180954b8b32)
 
 
 5) 머리 초기화
@@ -153,7 +153,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 머리 외에도 제거 및 초기화가 필요한 요소는 ‘D’ 버튼을 통하여 초기화가 가능합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/30317e5d-2ade-42d6-acaa-fd51607f2be4)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/e7355b0e-a4c0-481e-9ccf-21bbc8de55c5)
 
 
 6) 설정 잠금기능
@@ -168,7 +168,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 
 (‘머리’ 설정 시 ‘모자’ 해제 / ‘모자’ 설정 시 ‘머리’ 해제)
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/dc55a396-8389-4ebe-a2af-449263175884)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/b1b3e218-4ee6-4d7c-8763-714dff9f28e7)
 
 
 7) 전체 랜덤기능
@@ -176,15 +176,7 @@ SPUM 에서 제공하는 외형 설정 기능을 통해 캐릭터의 모습을 �
 If you want to give randomness to the entire appearance of the character, you can use ‘ALL ITEMS RANDOM’.
 Sets all appearances at random except for locked appearance elements.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/29f6bb93-de95-41e7-96d0-2727f5e930f0)
-
-8) Full initialization
-
-캐릭터의 외형 전체에 무작위성을 부여하고 싶다면 ‘ALL ITEMS RANDOM’을 활용하면 됩니다.
-
-잠금 처리된 외형요소를 제외한 모든 외형을 랜덤으로 설정합니다.
-
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/8ad305f9-c44a-4424-bbc7-54d95b4d5bee)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/974af0c8-328e-4d9f-a260-e2c33709dc31)
 
 
 8) 전체 초기화
@@ -193,7 +185,7 @@ Sets all appearances at random except for locked appearance elements.
 
 잠금여부에 상관없이 모든 요소를 처음으로 되돌리므로 신중히 사용하십시오.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/a711d571-b492-48ca-8c6e-fbe6f02cb848)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/fa8bd4ed-d428-4c3f-91e4-dea42306ec9d)
 
 캐릭터 외형 설정을 마친 캐릭터는 저장 후 활용할 수 있습니다. 저장에 관련된 내용은 [캐릭터 저장/수정] 에서 확인하십시오.
 
@@ -219,7 +211,7 @@ SPUM 에서 제공하는 애니메이션 기능을 활용해 캐릭터의 동작
 
 TIME의 바를 조작하여 애니메이션의 진행 정도를 설정할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/ce988add-2935-4549-b7ab-84568df2fdac)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a310e6cd-8366-40fd-97b9-252113fe596c)
 
 * SPEED 기능
 
@@ -231,23 +223,23 @@ SPEED 바를 조작하여 애니메이션 재생속도를 늦추거나 빠르게
 
 (0%~200% 범위 내 조절가능)
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2691698b-913e-42f3-a1ce-2c6bb677bb0f)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/112f2191-2c8e-43bc-b111-befa0c8bd44f)
 
 * 확대/축소 기능
 
 SPUM 캐릭터의 크기를 확대 및 축소해서 살펴볼 수 있는 기능입니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2bbcdb37-cfcb-4d3c-88b7-a825f5b32cf5)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/af8582a2-c268-49ee-a55f-0d4240c84fb8)
 
 SPUM 내 최대/최소 크기 도달시, ‘REACHED MAXIMUM SIZE’ 및 ‘REACHED MINIMUM SIZE’ 메세지가 각각 팝업으로 출력됩니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/755181d3-e1dc-4b7f-9f81-6248d9dc3db5)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/145e824e-5e6d-4def-a969-55b06bf8de9b)
 
 * 애니메이션 동작 기능
 
 SPUM 내부 제공되는 다양한 애니메이션을 통하여 애니메이션이 동작하는 모습을 관찰할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/9ce08766-4320-4ff3-8c32-ec14df501ad7)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/edb8291b-08ff-4434-aa3f-40705c494418)
 
 
 #  SPUM 캐릭터 저장/수정
@@ -264,31 +256,31 @@ SPUM 에서 제작한 캐릭터는 유니티 에디터상에서 저장할 수 �
 
 1) ‘SAVE UNIT’ 버튼을 눌러 현재 꾸며둔 상태의 캐릭터를 저장합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/d2900ad5-878f-4696-8103-2b20c88ce665)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/0812b9ae-51df-4ad1-a45d-65fd990e6320)
 
 2) 저장에 성공하면 아래 이미지와 같이 “SAVED UNIT OBJECT 유닛명” 메세지가 팝업으로 출력됩니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/5ba23578-aa50-4f9e-a4b9-0397859c52de)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/bbb46325-80ab-4889-9f63-3770f565ce34)
 
 3) 저장이 완료된 캐릭터는 [Assets->Resources->SPUM->SPUM_Units] 경로 내에 프리팹의 형태로 확인할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/da53959d-87df-4999-b973-78f60373010c)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/d9f2b804-da38-4b4b-b5f0-f910132d33e7)
 
 * 수정하기
 
 1) ‘LOAD UNIT’ 버튼을 눌러 저장했던 캐릭터를 불러올 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/41d9fd25-28af-433d-be8b-938c74cb02ab)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/1cdb817a-006b-4611-94cd-041d9b0ae2d5)
 
 2) 해당 버튼을 클릭하면 아래와 같이 저장했던 캐릭터의 목록을 불러옵니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/a818df21-192f-415d-b243-7667dfcb659f)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/dc4ed051-0f7e-49de-a0d3-5cbdfd8dc5f2)
 
 3) 편집이 필요한 캐릭터를 선택하면 기존 ‘SAVE UNIT’ 버튼이 ‘EDIT UNIT’ 으로 바뀐것을 확인할 수 있습니다.
 
 캐릭터를 원하는 모습으로 수정한 후 ‘EDIT UNIT’ 버튼을 눌러 변경사항을 저장합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/abc8d249-cba2-4b0f-94c5-c755404ed48c)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/68aec081-a813-4ba6-9ef9-bba3782efa10)
 
 * 새 캐릭터
 
@@ -296,7 +288,7 @@ SPUM 에서 제작한 캐릭터는 유니티 에디터상에서 저장할 수 �
 
 해당 버튼을 누르면 꾸미고 있던 캐릭터가 초기화되므로, 작업중이던 캐릭터는 저장 후 사용하시면 됩니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e9031a29-47d7-4231-82bf-e78a3e55bd5f)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/83b781c2-f0bb-4833-8607-24e4b23b306f)
 
 # SPUM Sample 씬 활용
 
@@ -312,57 +304,57 @@ Move SPUM Sample Thin Character
 
 1) [Assets->SPUM->Sample->Scene] 경로의 Sample 씬을 실행합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/cd6e94dc-e567-4294-9392-e1f81c31b230)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/2c0acb0f-239a-496f-8778-584daa64464a)
 
 2) 마우스를 클릭하여 SPUM 캐릭터를 선택 및 원하는 위치로 이동할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/cc22d2a3-d9ca-41a9-bfa1-22f1d8c15e1f)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/bd9876fe-b5b8-4080-a4ea-d5114b3c60ea)
 
 * SPUM Sample 씬 캐릭터 전체 배치하기
 
 1) [Assets->SPUM->Sample->Scene] 경로의 Sample 씬 의 Hierarchy를 실행합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/e8d5badc-cd9d-4962-8a33-26d05150b6f2)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/f3884dad-f9e8-40fe-802d-87bc7a50e412)
 
 2) Sample 씬 내부 ‘PlayerManager’ 를 선택합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/7b4ed06e-9f7d-4eb7-ad51-59599af4b866)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/6cfb5737-3474-4d1a-b46a-123781ad02a5)
 
 3) ‘PlayerManager’ 의 인스펙터 내부 ‘Generate’ 를 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/33b927a8-14e1-4f36-b597-79dd13a81605)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/7574732d-24d3-4862-b17f-18625c6640be)
 
 4) [PlayObject->PlayerObject] 경로 내 저장한 SPUM 캐릭터들이 생성된 것을 확인할 수 있습니다.
 
 GAME 창에서도 캐릭터가 추가된 것을 확인할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/b5b1f231-c9d9-40f7-8df7-bd3c059ee34a)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/5e422965-7d19-4a89-994d-4b5b4bea75a8)
 
 * SPUM Sample 씬 특정 캐릭터 배치하기
 
 1) [Assets->SPUM->Sample-> Prefabs] 경로 내부 ‘SamplePlayer’ 프리팹을 Sample 씬 Hierarchy 내부 PlayerObject 아래에 배치합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/83ab1982-f486-414d-9a8c-733f613155ad)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/4891ab2a-e48a-44c8-875c-767ca2bf9ae6)
 
 2)  SPUM을 통해 제작했던 캐릭터 프리팹을 [PlayObject->PlayerObject] 내부에 배치합니다.
 
 저장한 SPUM 캐릭터는 기본적으로 [Assets->Resources->SPUM->SPUM_Units] 경로에 위치하고 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4da0c011-4234-41e9-8ede-fc5b62f06524)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/96df52f6-e8d0-4029-aebb-f2eb6bb31fbb)
 
 3) 추가한 캐릭터의 위치정보를 초기화 시켜줍니다.
 
 위치정보를 초기화하지 않으면 정상적으로 클릭되지 않을 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c4114fcc-7891-4784-a487-80aa53166aad)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a8b4e5b8-bb80-4df9-a117-c5603149b25a)
 
 4) ‘SamplePlayer’ Inspector 내부 ‘Player Obj’ 스크립트의 Prefabs 속성을 설정하기 위해 클릭해줍니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/cb498e8f-8f13-417b-b5a5-46d742ae6c96)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/a104c5ea-5710-4ec7-9be8-6c8c21edc3df)
 
 5) ‘Select SPUM_Prefabs’ 창이 뜨면, 배치한 캐릭터 프리팹을 선택해줍니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/22591f8b-3383-4e1a-842c-4813294eb6f3)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/67def854-eb68-4a4f-bf66-f7a6dc802682)
 
 
 
