@@ -8,7 +8,7 @@ SPUM 의 캐릭터 생성 기능은 유니티 에디터에서만 사용이 가�
 
 스펌을 통해서 생성이 가능한 캐릭터 의 저장 형태는, 유니티 Prefab, Sprite Sheet 이미지, Gif 재생 이미지 입니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/c9ec05dc-35e2-4a9d-9428-3711051f8a0d)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/344e3290-b603-45f2-8417-f6e4bca5717f)
 
 # SPUM 구매
 
@@ -19,7 +19,7 @@ SPUM 은 현재 유니티 어셋 전용으로 제작 되어서 판매중입니�
 **Unity Asset Store**
 Link to Purchase : : https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715
 
-![0](https://github.com/soonsoon2/SPUM_Official/assets/25531159/40ac7994-b30a-4cdf-aba7-60c6a3c11ed8)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/cb7a6dc7-c692-4d4f-9a74-35424b6f558e)
 
 # 사용자 라이센스
 
@@ -57,27 +57,27 @@ SPUM 무료버전 링크 – **https://github.com/soonsoon2/SPUM/releases/tag/f
 
 2) ‘SPUM_1.0.2._Free.unitypackage’ 를 클릭하여 다운로드 합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/fe3102f3-32e7-462d-a18e-a1ae9269c51c)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/d1ffab95-4fb3-411a-8840-8a4a9c67979f)
 
 3) 다운로드한 ‘SPUM_1.0.2._Free.unitypackage’ 을 유니티 프로젝트에 Drag&Drop 합니다.
 
 이후 ‘Import’ 를 클릭하여 파일을 추가합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/4882c6cd-30d3-44a4-8170-afedb5d10ea1)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/67d52b10-8b84-4608-815b-ab21bd8c92c5)
 
 4) [Assets->SPUM->Scene] 경로 내 ‘SPUM_Scene’ 을 더블클릭해 실행합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/6e08458e-01e4-4f9d-b900-b0aa2a3c02af)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/71dfcaf6-9dbb-4b5f-b4e2-da221cbf6cb6)
 
 5) ‘SPUM_Scene’ 의 Hierarchy 내부 ‘SPUM_Manager’ 를 선택합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3388b8bc-2583-4f41-b8a3-982369e8f7f7)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/ad7b304a-1be0-40e5-bda8-06d4bd946da3)
 
 6) 최초 리소스를 불러오기 위해 Inspector 내부 ‘Install Resources Data’ 를 클릭합니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/2677eb50-0711-43ed-8a84-4c22e62ee599)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/33c0ce11-987e-4822-ac58-90d3a3a11d11)
 
 7) 해당 씬을 실행하면 SPUM 무료버전이 정상적으로 동작하는 것을 확인할 수 있습니다.
 
-![image](https://github.com/soonsoon2/SPUM_Official/assets/25531159/3c9e0f6f-ad78-48ef-94f3-25bfcbe73480)
+![image](https://github.com/soonsoon2/SPUM/assets/25531159/17a48302-d3a7-4ccf-955d-40e53b867ceb)
 
