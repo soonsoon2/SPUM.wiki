@@ -5,6 +5,9 @@
 
 ***
 
+## Lastest Version Changed
+* [170 version](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)  
+
 ## Introducing SPUM
 * [About SPUM](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#about-spum)  
 * [PURCHASE](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#purchase)  
