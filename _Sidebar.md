@@ -1,7 +1,7 @@
   
 ***
 
-## [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
+## [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
 
 ***
 

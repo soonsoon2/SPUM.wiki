@@ -1,10 +1,12 @@
   
 ***
 
-## [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
+## [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
 
 ***
 
+## 최신버젼 변경내용
+* [170 버젼](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)  
 
 ### SPUM 에 대한 소개
 * [SPUM 이란?](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%9D%B4%EB%9E%80)  
