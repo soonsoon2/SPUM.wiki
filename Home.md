@@ -1,6 +1,6 @@
 # SPUM Wiki Documentation
 
-## Lastest new Vesion 170 changed list.
+## Lastest new Version 170 changed list.
 * [170 version](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)  
 
 ## Introduction
