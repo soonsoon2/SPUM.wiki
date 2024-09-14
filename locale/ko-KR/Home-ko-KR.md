@@ -1,5 +1,9 @@
 # SPUM 사용자 메뉴얼 위키
 
+## 최신 170 버젼 변경목록 확인
+[170 버젼 변경내역](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-Korean-introducing) 
+
+
 ## 위키 페이지 소개
 
 이 페이지는 SPUM 사용자를 위한 메뉴얼 위키 페이지 저장소입니다. **[SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715?locale=ko-KR) (Soonsoon Pixel Unit Maker)**  
