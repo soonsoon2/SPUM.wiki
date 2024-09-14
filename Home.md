@@ -1,5 +1,8 @@
 # SPUM Wiki Documentation
 
+## Lastest new Vesion 170 changed list.
+* [170 version](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)  
+
 ## Introduction
 
 This is a documentation page for **[SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715?locale=ko-KR) (Soonsoon Pixel Unit Maker)** users.  
