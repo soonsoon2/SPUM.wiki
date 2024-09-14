@@ -3,7 +3,8 @@ This page introduces the updates for SPUM version 170.
 
 # SPUM Manager Update
 
-There have been many changes to the SPUM Manager syst
+There have been many changes to the SPUM Manager system.
+
 ** In most cases, you can resolve the issue by re-importing the SPUM Manager. **
 
 ​
