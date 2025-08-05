@@ -6,6 +6,7 @@
 ***
 
 ## Lastest Version Changed
+* [180 version](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG)
 * [170 version](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)  
 
 ## Introducing SPUM
