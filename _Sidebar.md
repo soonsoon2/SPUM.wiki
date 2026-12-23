@@ -1,49 +1,39 @@
-  
-***
+### [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
 
-## [English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)
+**Versions**
+* [1.9.0 (current)](https://github.com/soonsoon2/SPUM/wiki/SPUM-190-version)
+* [1.8.0](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG)
+* [1.7.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)
 
-***
+**Introducing SPUM**
+* [About SPUM](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#about-spum)
+* [Free and paid versions](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#free-and-paid-versions)
+* [License](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#license)
 
-## Lastest Version Changed
-* [180 version](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG)
-* [170 version](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version)  
+**Install**
+* [Requirements](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#requirements)
+* [Paid version](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#install-the-paid-version)
+* [Free version](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#install-the-free-version)
+* [Update](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#update-spum)
 
-## Introducing SPUM
-* [About SPUM](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#about-spum)  
-* [PURCHASE](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#purchase)  
-* [License](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM#license) 
+**How to use**
+* [Screen layout](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#screen-layout)
+* [Parts](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#parts)
+* [Colors](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#colors)
+* [Preview and animation](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#preview-and-animation)
+* [Concept generator](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#concept-generator)
+* [Save, load and edit](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#save-load-and-edit)
+* [Unit code](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#unit-code)
+* [Sample scene](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#sample-scene)
 
-## Build environment  
-* [Install Compatibility](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#install-compatibility)  
-* [Setting an environment](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment#setting-an-environment)
+**Use characters**
+* [Prefab in code](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#use-the-prefab-in-code)
+* [Another project](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#move-units-to-another-project)
+* [Sprite sheet and GIF](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#sprite-sheet-and-gif-beta)
 
+**Add-ons**
+* [Add-on packs](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System)
 
-## How to use
-* [How to run](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#how-to-run)
-* [Tribe Setting](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#tribe-setting)
-* [Class Setting](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#class-setting)
-* [Appearance Settings](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#appearance-settings)
-* [Animation](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#animation)
-* [SAVE & MODIFICATION](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#save--modification)
-* [SAMPLE SCENE](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM#sample-scene)
-
-
-## Export Chracters
-* [Export Prefab](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#export-prefab)  
-* [Sheet image & Gif](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#sheet-image--gif)  
-* [Using Prefab object](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#using-prefab-object)  
-* [Using sheet image](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters#using-sheet-image)
-
-
-## Addon System
-* [Applying add-on](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#applying-add-on)  
-* [2D Retro Heroes](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#2d-retro-heroes)  
-* [2D Monster Undead](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#2d-monster-undead)  
-* [2D Monster Orc](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#2d-monster-orc)  
-* [2D Elf Heroes](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#2d-elf-heroes)  
-* [Pixel Units Basic](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System#pixel-units-basic)
-
-## Other Information
-* [Other Information](https://github.com/soonsoon2/SPUM/wiki/SPUM-Other-Information)
-
+**Help**
+* [Troubleshooting](https://github.com/soonsoon2/SPUM/wiki/Troubleshooting)
+* [Videos](https://github.com/soonsoon2/SPUM/wiki/SPUM-Other-Information)

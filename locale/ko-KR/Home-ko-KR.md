@@ -1,59 +1,58 @@
-# SPUM 사용자 메뉴얼 위키
+# SPUM 위키
 
-## 최신 170 버젼 변경목록 확인
-[170 버젼 변경내역](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-Korean-introducing) 
+**[English](https://github.com/soonsoon2/SPUM/wiki) | [한국어](https://github.com/soonsoon2/SPUM/wiki/Home-ko-KR)**
 
+Unity 에디터에서 2D 픽셀 캐릭터를 만드는 도구 **SPUM(Soonsoon Pixel Unit Maker)** 의 설명서입니다. [Unity 에셋스토어 유료판](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715)과 이 저장소의 [무료판](https://github.com/soonsoon2/SPUM)을 함께 다룹니다.
 
-## 위키 페이지 소개
+![SPUM 1.9.0](https://github.com/soonsoon2/SPUM/wiki/images/190/01_main.png)
 
-이 페이지는 SPUM 사용자를 위한 메뉴얼 위키 페이지 저장소입니다. **[SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715?locale=ko-KR) (Soonsoon Pixel Unit Maker)**  
+## 현재 버전 (2026-12-20 확인)
 
-영문 사용자를 위한 위키 문서는 [English Wiki](https://github.com/soonsoon2/SPUM/wiki) 페이지를 참조해주세요.
+| 상품 | 버전 | Unity |
+|---|---|---|
+| 2D Pixel Unit Maker - SPUM (SPUM Manager, 유료) | 1.9.0 | 6000.0 ~ 6000.3 (Built-in Render Pipeline) |
+| SPUM 무료판 (이 저장소) | 1.9.0 Free | 2022.3 ~ 6000.3 (Built-in Render Pipeline) |
+| SPUM 애드온 팩 | 3.1.2 | 6000.0 ~ 6000.3 (Built-in Render Pipeline) |
 
-아래 항목을 통해서 SPUM 에 대한 소개와 구매 방법, 라이센스, 설치방법 및 사용방법과 다른 기타 정보를 살펴볼 수 있습니다.   
-자세한 내용은 아래 항목을 참조해주세요.
+바뀐 내용: [1.9.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-190-version-ko-KR) · 이전: [1.8.0(영문)](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG) · [1.7.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-Korean-introducing)
 
-### SPUM 에 대한 소개
+## 목차
 
-* [SPUM 이란?](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%9D%B4%EB%9E%80)  
-* [SPUM 구매](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EA%B5%AC%EB%A7%A4)  
-* [사용자 라이센스](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%9D%BC%EC%9D%B4%EC%84%BC%EC%8A%A4)  
-* [SPUM 무료버전](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum-%EB%AC%B4%EB%A3%8C%EB%B2%84%EC%A0%84)
+**SPUM 소개**
+* [SPUM이란?](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#spum이란)
+* [무료판과 유료판](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#무료판과-유료판)
+* [라이선스](https://github.com/soonsoon2/SPUM/wiki/Introducing-SPUM%E2%80%90ko%E2%80%90KR#라이선스)
 
-### 설치 환경
-* [SPUM 설치환경/호환성](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment%E2%80%90ko%E2%80%90KR#spum-%EC%84%A4%EC%B9%98%ED%99%98%EA%B2%BD%ED%98%B8%ED%99%98%EC%84%B1)  
-* [SPUM 사용 환경구축](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment%E2%80%90ko%E2%80%90KR#spum-%EC%82%AC%EC%9A%A9-%ED%99%98%EA%B2%BD%EA%B5%AC%EC%B6%95)
+**설치**
+* [필요한 환경](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment%E2%80%90ko%E2%80%90KR#필요한-환경)
+* [유료판 설치](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment%E2%80%90ko%E2%80%90KR#유료판-설치)
+* [무료판 설치](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment%E2%80%90ko%E2%80%90KR#무료판-설치)
+* [업데이트](https://github.com/soonsoon2/SPUM/wiki/Building-the-SPUM-environment%E2%80%90ko%E2%80%90KR#업데이트)
 
+**사용법**
+* [화면 구성](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#화면-구성)
+* [파츠](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#파츠)
+* [색](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#색)
+* [미리보기와 애니메이션](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#미리보기와-애니메이션)
+* [컨셉 생성](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#컨셉-생성)
+* [저장·불러오기·수정](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#저장불러오기수정)
+* [유닛 코드](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#유닛-코드)
+* [샘플 씬](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#샘플-씬)
 
-### 사용방법
-* [SPUM 실행하기](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0)  
-* [SPUM 캐릭터 종족 설정](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A2%85%EC%A1%B1-%EC%84%A4%EC%A0%95)  
-* [SPUM 캐릭터 병과 설정](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%B3%91%EA%B3%BC-%EC%84%A4%EC%A0%95)  
-* [SPUM 캐릭터 외형 설정](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%99%B8%ED%98%95-%EC%84%A4%EC%A0%95)  
-* [SPUM 캐릭터 애니메이션](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)  
-* [SPUM 캐릭터 저장/수정](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%A0%80%EC%9E%A5%EC%88%98%EC%A0%95)  
-* [SPUM Sample 씬 활용](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR#spum-sample-%EC%94%AC-%ED%99%9C%EC%9A%A9)
+**게임에서 쓰기**
+* [코드에서 프리팹 쓰기](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#코드에서-프리팹-쓰기)
+* [다른 프로젝트로 옮기기](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#다른-프로젝트로-옮기기)
+* [스프라이트 시트와 GIF(베타)](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#스프라이트-시트와-gif베타)
 
+**애드온**
+* [애드온 팩](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR)
 
-### 캐릭터 내보내기
-* [Prefab 추출](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#prefab-%EC%B6%94%EC%B6%9C)  
-* [Atlas, GIF 추출](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#atlas-gif-%EC%B6%94%EC%B6%9C)  
-* [유니티 프로젝트 Prefab 적용](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#%EC%9C%A0%EB%8B%88%ED%8B%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-prefab-%EC%A0%81%EC%9A%A9)  
-* [유니티 프로젝트 Atlas 적용](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters%E2%80%90ko%E2%80%90KR#%EC%9C%A0%EB%8B%88%ED%8B%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-atlas-%EC%A0%81%EC%9A%A9)  
+**도움말**
+* [문제 해결](https://github.com/soonsoon2/SPUM/wiki/Troubleshooting-ko-KR)
+* [영상](https://github.com/soonsoon2/SPUM/wiki/SPUM-Other-Information%E2%80%90ko%E2%80%90KR)
 
+## 문의
 
-### 에드온 시스템
-* [SPUM 확장팩 적용](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR#spum-%ED%99%95%EC%9E%A5%ED%8C%A9-%EC%A0%81%EC%9A%A9)  
-* [2D Retro Heroes](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR#2d-retro-heroes)  
-* [2D Monster Undead](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR#2d-monster-undead)  
-* [2D Monster Orc](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR#2d-monster-orc)  
-* [2D Elf Heroes](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR#2d-elf-heroes)  
-* [Pixel Units Basic](https://github.com/soonsoon2/SPUM/wiki/SPUM-Addon-System%E2%80%90ko%E2%80%90KR#pixel-units-basic)  
-
-### 기타정보
-* [SPUM 관련 영상 모아보기](https://github.com/soonsoon2/SPUM/wiki/SPUM-Other-Information%E2%80%90ko%E2%80%90KR#spum-%EA%B4%80%EB%A0%A8-%EC%98%81%EC%83%81-%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0)  
-
-
-## 문의  
-문의 사항이 있는 경우 아래 이메일 주소로 문의해주세요.  
-[soonsoon@soonsoons.com](soonsoon@soonsoons.com)
+* 이메일: soonsoon@soonsoons.com
+* 커뮤니티: [SPUM Base](https://spum.soonsoon.ai/) · [Discord](https://discord.gg/9gcTBSwSaT)
+* 버그 제보: [GitHub Issues](https://github.com/soonsoon2/SPUM/issues)

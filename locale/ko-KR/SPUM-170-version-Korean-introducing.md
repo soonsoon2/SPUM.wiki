@@ -1,3 +1,5 @@
+> 이 페이지는 SPUM 1.7.0에서 바뀐 내용입니다. 현재 버전은 [SPUM 1.9.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-190-version-ko-KR)과 [사용법](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM%E2%80%90ko%E2%80%90KR)을 보세요.
+
 SPUM 170 버젼에 대한 업데이트 내용 소개 페이지입니다.
 
 
@@ -151,7 +153,7 @@ Add 버튼을 누르면 새로운 이름으로 프리셋을 만들 수 있습니
 
 ​
 
-만약 자신만의 에드온을 직접 제작하고 싶다면, 상단의 스펌 메뉴를 활용하시면 됩니다.
+만약 자신만의 에드온을 직접 제작하고 싶다면, 상단의 스펌 메뉴(1.9.0부터는 **Tools > SPUM**)를 활용하시면 됩니다.
 
 ​
 ![image](https://github.com/user-attachments/assets/2b64c905-a81b-453e-bff8-5059272c0dba)

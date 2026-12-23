@@ -1,80 +1,35 @@
 # About SPUM
 
-SPUM (Sunsoon Pixel Unit Maker) is a character generator set that helps developers develop Unity-based games to create 2D pixel-design characters.
+SPUM (Soonsoon Pixel Unit Maker) is a Unity Editor tool for making 2D pixel characters. You combine a body, hair, clothes, armor, weapons and other parts, choose colors and animations, and save the result as a Unity prefab.
 
-SPUM’s character creation function is only available in Unity Editor.
-(This may be updated in the future. )
+* Saved characters are Unity prefabs with an Animator. They work in your game builds.
+* The maker itself runs only inside the Unity Editor.
+* With the sprite sheet exporter (beta) you can also export sprite sheet images and GIFs.
 
-The types of saved characters that can be created through SPUM are Unity Prefab, Sprite Sheet Image, and Gif Playback Image.
+![SPUM 1.9.0](https://github.com/soonsoon2/SPUM/wiki/images/190/01_main.png)
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/344e3290-b603-45f2-8417-f6e4bca5717f)
+# Free and paid versions
 
-# PURCHASE
-SPUM is currently being produced and sold exclusively for Unity Asset.
-Officially available only through the Unity Asset Store.
+SPUM is officially available from two places only:
 
-**Unity Asset Store**
-Link to Purchase  
-https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715
+| | Paid version | Free version |
+|---|---|---|
+| Where | [Unity Asset Store — 2D Pixel Unit Maker - SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715) | [GitHub — soonsoon2/SPUM](https://github.com/soonsoon2/SPUM) |
+| SPUM Manager | 1.9.0 | 1.9.0 (same code) |
+| Bodies | 13 (Human, Elf, Orc, Devil, Skeleton) | Human ×1 |
+| Parts | 200+ part images (Legacy, Ver121, Ver300) | 29: eyes 2, hair 3, facial hair 2, clothes 6, pants 3, helmets 3, armor 3, weapons 5, back 2 |
+| Animations | Full set, including horse riding | 14 |
+| Horse | Yes | No |
+| Commercial use | Yes, under the Asset Store EULA | No, non-commercial only ([free license](https://github.com/soonsoon2/SPUM#license)) |
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/cb7a6dc7-c692-4d4f-9a74-35424b6f558e)
+Because both versions use the same SPUM Manager and folder structure, units made with the free version open in the paid version, and add-on packs work with both.
+
+If SPUM came from anywhere else, it is not an official copy and we cannot support it.
 
 # License
 
-### **1. About SPUM Paid Licenses**
+**Paid version and add-ons.** Your rights come from the [Unity Asset Store EULA](https://unity.com/legal/as-terms) and the license text inside each package. SPUM Base members can also read the [SPUM Base terms](https://spum.soonsoon.ai/terms/) ([English](https://spum.soonsoon.ai/terms/en/)), which add permissions for promotion and rules for AI tools. The terms never narrow what the Asset Store license allows.
 
-Resources created using the SPUM paid version are available for commercial use.
+**Free version.** The free version follows the license in the [repository README](https://github.com/soonsoon2/SPUM#license).
 
-However, currently, the SPUM is exclusively for Unity Editor and cannot be used outside of the fields defined by Unity EULA, as well as game projects using Unity.
-([Explore Standard Unity Asset Store EULA](https://unity.com/legal/as-terms))
-
-In addition, a separate license agreement must be entered into for use.
-
-### **2. SPUM Free License Guide**
-
-Resources created using the free version of SPUM are not available for commercial use.
-The free version is a license provided for individual learning and test production
-
-In addition, a separate license agreement must be entered into for use.
-
-Contact
-[soonsoon@soonsoons.com](mailto:soonsoon@soonsoons.com)
-
-# Free Version
-
-### 1. Before we go any further
-
-The free version of SPUM is distributed to individual users/students/amateur developers for the SPUM experience.
-[[Explore free SPUM ](https://www.soonsoon.co/docs/intoroduce/licence-free/)[licenses](https://www.soonsoon.co/docs/spum/spum-end-user-license-agreement/)]
-
-### 2. Download the free version of SPUM and build your environment
-
-1) Access the link below for downloading the free version of SPUM.
-
-Link to SPUM free version – https://github.com/soonsoon2/SPUM/releases/tag/free
-
-2) Click ‘SPUM_1.0.2._Free.unitypackage’ to download.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/d1ffab95-4fb3-411a-8840-8a4a9c67979f)
-
-3) Drag & Drop the downloaded ‘SPUM_1.0.2._Free.unitypackage’ into the Unity project.
-Then click ‘Import’ to add the file.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/67d52b10-8b84-4608-815b-ab21bd8c92c5)
-
-4) Double-click and run ‘SPUM_Scene’ in the [Asset->SPUM->Scene] path.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/71dfcaf6-9dbb-4b5f-b4e2-da221cbf6cb6)
-
-5) Select ‘SPUM_Manager’ inside Hierarchy of ‘SPUM_Scene’.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/ad7b304a-1be0-40e5-bda8-06d4bd946da3)
-
-6) Click ‘Install Resources Data’ inside the Inspector to load the initial resource.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/33c0ce11-987e-4822-ac58-90d3a3a11d11)
-
-7) When you run this scene, you can see that the free version of SPUM is functioning
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/17a48302-d3a7-4ccf-955d-40e53b867ceb)
-
+Questions about licenses: soonsoon@soonsoons.com

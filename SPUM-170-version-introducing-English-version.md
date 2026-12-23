@@ -1,3 +1,5 @@
+> This page describes what changed in SPUM 1.7.0. For the current version see [SPUM 1.9.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-190-version) and [How to use](https://github.com/soonsoon2/SPUM/wiki/How-to-use-SPUM).
+
 This page introduces the updates for SPUM version 170.
 
 
@@ -16,7 +18,7 @@ There have been many changes to the SPUM Manager system.
 
 
 ​
-If you add a package or have a problem while using it, select the Steam Manager object and click Regenerate data & Load Package at the bottom to properly connect the data again.
+If you add a package or have a problem while using it, select the SPUM_Manager object and click Regenerate data & Load Package at the bottom to properly connect the data again.
 
 ![image](https://github.com/user-attachments/assets/bb38bb4d-de68-4c58-80dd-5cc1773086ff)
 
@@ -35,7 +37,7 @@ The main UI of SPUM Manager has been slightly changed. The most important part i
 
 ![image](https://github.com/user-attachments/assets/0c3d06d7-1afc-4de4-a703-cac6e27739b7)
 
-각 스테이트를 눌러보시면 아래와 같이 해당 스테이트에 추가된 클립들을 보실 수 있습니다.
+Press a state to see the clips added to it, as shown below.
 
 ![image](https://github.com/user-attachments/assets/9a2609ab-a977-4476-883c-4de9ee9a0149)
 
@@ -149,7 +151,7 @@ If the add-on is added correctly, it will have the following folder structure.
 
 ​
 
-If you want to create your own add-on, you can use the Steam menu at the top.
+If you want to create your own add-on, you can use the SPUM menu at the top (**Tools > SPUM** since 1.9.0).
 
 ​
 ![image](https://github.com/user-attachments/assets/2b64c905-a81b-453e-bff8-5059272c0dba)

@@ -1,310 +1,113 @@
-# How to run
+This page follows SPUM Manager **1.9.0** (paid and free). The screens come from the free version; the paid version has more parts and a horse button.
 
-**1. Running a SPUM**
-*. Proceed with SPUM added to Unity Editor.
-If the installation did not proceed, refer to the .
+# Screen layout
 
-[![Video Label](https://img.youtube.com/vi/vwRs-6DTggc/0.jpg)](https://youtu.be/vwRs-6DTggc)
+Open `Assets/SPUM/Scene/SPUM_Scene.unity` and press **Play**. Set the Game view to 1920×1080 to get the layout below.
 
+![SPUM main screen](https://github.com/soonsoon2/SPUM/wiki/images/190/01_main.png)
 
-1) Run the ‘SPUM_Scene.unity’ scene in the [Assets->SPUM->Scene] path.
+| Area | What it does |
+|---|---|
+| Left column | **RANDOM COLOR** (when on, random also picks colors) · **SAVE UNIT** (becomes **EDIT UNIT** while you edit a loaded unit) · **LOAD UNIT** · **NEW UNIT** · **UNIT CODE** |
+| Top of the preview | Unit name (used as the prefab name) and the number of saved units |
+| Beside the preview | **+ / −** zoom · body button (normal unit) · horse button (paid version only) |
+| Under the preview | Current clip and its length · **TIME** (scrub through the clip) · **SPEED** (playback speed) |
+| Bottom tabs | **CONCEPT** (concept generator) · **ANIM STATE** (clips per state) · **ANIM PRESET** (saved animation sets) |
+| Right side | Part cards · **RANDOM** (all unlocked parts) · **RESET** (remove all unlocked parts) |
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f09b940d-10d1-4d1a-9395-2be429f7f02d)
+# Parts
 
-2) When you run it, you can see how SPUM works as shown below.
+The part cards are, from the top left: **Eye, Hair, Facial hair, Helmet, Clothes, Pants, Armor, Back, Weapon (one hand), Weapon (other hand)**. A card's icon turns red when that part is worn.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/d8428cd3-3237-4ba4-a4fb-681221418392)
+| Button | What it does |
+|---|---|
+| Card picture | Opens the part list for that slot |
+| **C** | Change the color of the worn part |
+| **R** | Pick a random part for this slot |
+| **D** | Remove the part |
+| Lock (blue) | Lock the slot. **R**, **D**, **RANDOM** and **RESET** leave locked slots alone. |
+| **M** (Hair card) | Turn the hair mask on or off, for hair worn under a helmet |
 
-# Tribe Setting
+**Choose a part.** Press the card picture. The list has one tab per package (for example **LEGACY**, **VER300** or an add-on). Press a part to wear it, then press **CLOSE**.
 
-**1. What is tribe setting?**
+![Part list](https://github.com/soonsoon2/SPUM/wiki/images/190/02_part_select.png)
 
-You can select a species by clicking the human appearance icon ‘Select tribe’ on the SPUM screen.
-It is a function to frame characters such as skin color, undead, and elf.
+If a package or add-on is missing from the tabs, see [Troubleshooting](https://github.com/soonsoon2/SPUM/wiki/Troubleshooting).
 
-*. Properties that serve as the skeleton of the character.
+# Colors
 
-If you set the tribe, your appearance will be initialized.
-It is recommended to select a tribe and use it as a way to decorate the character.
+Press **C** on a worn part.
 
-**2. How to tribe setting**
+![Color picker](https://github.com/soonsoon2/SPUM/wiki/images/190/03_color.png)
 
-1) Click the Select tribe button.
+* **TYPE 1 / TYPE 2** switch between two picker styles.
+* Pick from the color field or type a HEX code (for example `712626`). **COPY** copies the HEX code.
+* The slots at the bottom keep colors you use often. Press an empty slot to save the current color, and a filled slot to use it.
+* Press **SELECT** to apply the color, or **X** to close.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/a188e9dd-8945-4026-96c2-cdb5048f6e15)
+# Preview and animation
 
-2) Select the desired tribe.
+* **+ / −** zoom the preview.
+* **TIME** shows one moment of the current clip. **SPEED** slows down or speeds up playback.
+* **ANIM STATE** shows the seven states: IDLE, MOVE, ATTACK, DAMAGED, DEATH, DEBUFF and OTHER. Press a state to see its clips, preview them, or add your own clips to that state.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/b685e9a4-56ad-4251-b714-5105246ad021)
+![Animation states](https://github.com/soonsoon2/SPUM/wiki/images/190/04_anim_state.png)
 
-# Class Setting
+* **ANIM PRESET** saves the current unit's animation set as a preset. Press **ADD** to make one. You can rename a preset and apply it to other units.
 
-**1. What is Class Settings?**
+![Animation presets](https://github.com/soonsoon2/SPUM/wiki/images/190/05_anim_preset.png)
 
-The SPUM internal class selection feature allows you to set up the cavalry.
-There is a difference between the infantry character and the animation of the mounted soldier character.
+The free version has 14 clips: idle, move, normal/bow/magic attack and skill, damaged, death, stun, concentrate, buff and sit.
 
-**2. Setting Up a Class**
+# Concept generator
 
-1) Click the Select Class button.
+The **CONCEPT** tab (SPUM CG, added in 1.8.0) builds a character from filters.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/78950650-f55f-4774-9da2-49cdfc55ae41)
+![Concept generator](https://github.com/soonsoon2/SPUM/wiki/images/190/06_concept.png)
 
-2) Select the desired vehicle.
+1. Choose **THEME**, **RACE**, **GENDER**, **CLASS** and **STYLE**. **ALL** selects every option in a row; the red **D** clears the row.
+2. **FIX BODY** keeps the current body. **STYLE ALLOW EMPTY** lets a slot stay empty when the style has no part for it.
+3. Press **GENERATE**, and again for another result. **RESET** clears the filters.
 
-You can release the vehicle by selecting the Trash icon.
+The generator uses only parts that are installed in your project. In the free version the results use the free human parts.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/72e4cc20-99b3-400b-92be-242b58666e4d)
+# Save, load and edit
 
+**Save.** Press **SAVE UNIT**. A message shows the saved name, the unit count goes up, and a new empty unit starts. The prefab is saved as `Assets/SPUM/Resources/Units/<unit name>.prefab`.
 
-# Appearance Settings
+![Saved](https://github.com/soonsoon2/SPUM/wiki/images/190/08_saved.png)
 
-**1. What is Character Appearance Settings?**
+**Load and edit.** Press **LOAD UNIT** to see your saved units.
 
-You can set the appearance of the character with the appearance setting function provided by SPUM.
-It is possible to create a character with a unique personality by combining various elements such as eyes, hair, and clothes.
+![Load unit data](https://github.com/soonsoon2/SPUM/wiki/images/190/09_load.png)
 
-The appearance can be set through the buttons in the right area of the SPUM UI.
+* Press a unit to load it. **SAVE UNIT** changes to **EDIT UNIT**; make your changes and press it to save over the same prefab.
+* The red **X** on a unit deletes it.
+* **<** and **>** change pages.
+* **BATCH PROCESS MODE** switches to batch mode, where you can apply the selected animation preset to all saved units.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/0b702727-2278-4c5a-8b03-6f7c7ff6a81d)
+**New unit.** **NEW UNIT** clears the editor and starts a new unit. Save your current unit first.
 
-From the top left, [Eye, hair, beard, hat, top, bottom, shoulder, cape, left-handed weapon, right-handed weapon] and random button and item reset.
+# Unit code
 
-**2. To set the appearance of a character**
+**UNIT CODE** turns the current unit into a text code, so you can share it or keep it outside Unity.
 
-1) Call hair Selection Window
+![Unit code](https://github.com/soonsoon2/SPUM/wiki/images/190/07_unit_code.png)
 
-As an example, proceed with the process of modifying the character’s hair.
-Click the hair icon to set the character’s hair.
+* The window opens with the current unit's code. Press **Copy** to copy it.
+* To rebuild a unit from a code, paste the code, press **Load**, then **Apply**.
+* A code can only rebuild parts that are installed in your project.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/313bbb5b-b1ae-44c5-9786-78157816dfcb)
+# Sample scene
 
-2) Decide your hair style
+`Assets/SPUM/Sample/Scene/Sample.unity` places your saved units in a small scene.
 
-Select and select the appropriate hair style.
-If you want to release the set head, click the ‘Trash Bin’ icon in the upper left corner.
+![Sample scene](https://github.com/soonsoon2/SPUM/wiki/images/190/10_sample.png)
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/a6419348-9244-420e-838f-3163f231a443)
+1. Save at least one unit in the SPUM scene.
+2. Open the Sample scene and press **Play**. Saved units are placed automatically.
+3. Click a unit to select it and show its animation buttons, then click the ground to move it there.
 
-The buttons at the top of the head selection window are categorized by version and extension pack.
-Depending on your selection, you can browse only the items in the desired category.
+Without playing, select **PlayerManager** in the Hierarchy and use its Inspector buttons: **CREATE UNIT** places saved units, **Align UNIT** lines them up, **CLEAR UNIT** removes them, and **CAPTURE UNITS** saves a picture to `Assets/SPUM/ScreenShots`. If that folder does not exist yet, create it first.
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/b4562940-0b10-4ccf-9342-a6f6a3e8a956)
-
-3) Determining the hair color
-
-The icon changes to red in areas where the item is attached, such as hair style.
-This will help you determine if the item is fitted.
-
-Press the ‘C’ button to invoke the Change Color window.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/12916557-3896-46db-bdfe-27c9c5d5e5c9)
-
-In the Change window, select the desired color to change the hair color.
-Other elements can be changed in the same way.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f5f2ec44-9422-4530-8dd5-9f90262d8f22)
-
-4) Utilize random elements
-
-There is also a random function for users who want to set their appearance at random.
-Click the ‘R’ button to take advantage of the random function.
-This allows you to see random changes in hair style and color.
-Other components can change components randomly in the same way.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/5b0a3cef-7549-4f90-a4a9-e180954b8b32)
-
-5) Initialize the hair
-
-You can reset the set item by pressing the ‘D’ button. (Recover to Not Installed)
-In addition to the hair, elements that require removal and initialization can be initialized through the ‘D’ button.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/e7355b0e-a4c0-481e-9ccf-21bbc8de55c5)
-
-6) Setting lock function
-
-Locking can prevent your favorite attributes or essential elements from changing.
-Setting the lock does not affect random through ‘R’.
-
-*. Due to the nature of SPUM, the hair and hat are not applied at the same time.
-To prevent the ‘R’ function of the hair and hat, both the hair and the hat need to be locked.
-(Undo ‘Hat’ when setting ‘Hair’ / Undo ‘Hair’ when setting ‘Hat’)
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/b1b3e218-4ee6-4d7c-8763-714dff9f28e7)
-
-7) Full random functionality
-
-If you want to give randomness to the entire appearance of the character, you can use ‘ALL ITEMS RANDOM’.
-Sets all appearances at random except for locked appearance elements.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/974af0c8-328e-4d9f-a260-e2c33709dc31)
-
-8) Full initialization
-
-If you want to initialize the entire appearance of the character, you can use ‘ALL ITEMS RESET’.
-Return all elements to the beginning, whether locked or not, so use it carefully.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/fa8bd4ed-d428-4c3f-91e4-dea42306ec9d)
-
-
-Characters who have completed the character appearance setting can be saved and used. 
-
-To avoid overlapping the character’s hair with the hat, the hair and hat cannot be worn in duplicate.
-
-*. The functions ‘DELETE’ and ‘ALL ITEMS RESET’ operate regardless of whether they are locked or not.
-
-
-# Animation
-
-**1. What is character animation?**
-
-You can check the behavior of the character using the animation function provided by SPUM.
-It supports functions such as zoom and playback speed to observe the character’s movements smoothly.
-
-**2. To manipulate character animation**
-
-* Time function
-*. When playing animation again after operating the TIME bar, click the animation inside the ‘ANIMATION LIST’ at the bottom.
-
-It is a function that allows you to view the animation of the character in a stationary state according to the progress.
-You can set the progress of the animation by manipulating the TIME bar.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/a310e6cd-8366-40fd-97b9-252113fe596c)
-
-* SPEED function
-This function controls the playback speed of the character animation.
-You can slow down or check the animation playback speed quickly by manipulating the SPEED bar.
-
-*. If the speed is set to 0%, the character stops working.
-(Adjustable within 0% to 200%)
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/112f2191-2c8e-43bc-b111-befa0c8bd44f)
-
-* Zoom in/out function
-This feature allows you to zoom in and out on the size of the SPUM character.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/af8582a2-c268-49ee-a55f-0d4240c84fb8)
-
-When the maximum/minimum size within the SPUM is reached, messages ‘REACHED MAXIMUM SIZE’ and ‘REACHED MINIMUM SIZE’ are displayed as pop-ups, respectively.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/145e824e-5e6d-4def-a969-55b06bf8de9b)
-
-* Animation List function
-
-You can observe the operation of the animation through various animations provided inside the SPUM.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/edb8291b-08ff-4434-aa3f-40705c494418)
-
-
-# SAVE & MODIFICATION
-
-**1. What is Save/Modify Character?**
-
-Characters created by SPUM can be saved on Unity Editor.
-The saved character is saved in the form of a prefab.
-
-**2. To save/modify characters**
-
-* Save
-1) Press the ‘SAVE UNIT’ button to save the currently decorated character.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/0812b9ae-51df-4ad1-a45d-65fd990e6320)
-
-2) If the save is successful, the message “SAVED UNIT OBJECT UNIT NAME” will be displayed as a pop-up as shown in the image below.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/bbb46325-80ab-4889-9f63-3770f565ce34)
-
-3) Characters that have been saved can be found in the form of prefabs within the [Assets-Resources-SPUM-SPUM_Units] path.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/d9f2b804-da38-4b4b-b5f0-f910132d33e7)
-
-* Modify
-1) Press the ‘LOAD UNIT’ button to recall the saved character.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/1cdb817a-006b-4611-94cd-041d9b0ae2d5)
-
-2) Click the appropriate button to recall the list of saved characters as shown below.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/dc4ed051-0f7e-49de-a0d3-5cbdfd8dc5f2)
-
-3) If you select a character that needs to be edited, you can see that the existing ‘SAVE UNIT’ button has been changed to ‘EDIT UNIT’.
-Modify the character to its desired appearance and press the ‘EDIT UNIT’ button to save the changes.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/68aec081-a813-4ba6-9ef9-bba3782efa10)
-
-* Create a new character
-
-1) You can create a new character through the ‘NEW UNIT’ button.
-If you press the button, the character you are decorating will be initialized, so you can save the character you are working on before using it.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/83b781c2-f0bb-4833-8607-24e4b23b306f)
-
-# SAMPLE SCENE
-
-**1. What is the SPUM Sample scene?**
-
-The sample scene included inside the SPUM allows you to place and manipulate characters created through SPUM.
-
-[![Video Label](https://img.youtube.com/vi/AofOL8MX7xE/0.jpg)](https://youtu.be/AofOL8MX7xE)
-
-2. Using the SPUM Sample Scene
-Move SPUM Sample Thin Character
-
-1) Run the Sample scene of the [Asset->SPUM->Sample->Scene] path.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/2c0acb0f-239a-496f-8778-584daa64464a)
-
-2) You can select and move the SPUM character to the desired location by clicking the mouse.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/bd9876fe-b5b8-4080-a4ea-d5114b3c60ea)
-
-Place the entire SPUM Sample scene character
-
-1) Runs a Hierarchy of the Sample scene in the [Assets->SPUM->Sample->Scene] path.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f3884dad-f9e8-40fe-802d-87bc7a50e412)
-
-2) Select ‘PlayerManager’ inside the sample scene.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/6cfb5737-3474-4d1a-b46a-123781ad02a5)
-
-3) Click ‘Generate’ inside the inspector of ‘Player Manager’.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/7574732d-24d3-4862-b17f-18625c6640be)
-
-4) [PlayObject->PlayerObject] You can see that the saved SPUM characters in the path have been created.
-You can also see the addition of characters in the GAME window.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/5e422965-7d19-4a89-994d-4b5b4bea75a8)
-
-* SPUM Sample Scene Place specific characters
-
-1) [Assets->SPUM->Sample->Prefabs] Place the ‘SamplePlayer’ prefab inside the path under the ‘PlayerObject’ inside the Sample thin Hierarchy.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/4891ab2a-e48a-44c8-875c-767ca2bf9ae6)
-
-2) Place the character prefabs created through SPUM inside [PlayObject->PlayerObject].
-The saved SPUM character is located in the path [Assets->Resources->SPUM->SPUM_Units] by default.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/96df52f6-e8d0-4029-aebb-f2eb6bb31fbb)
-
-3) Initializes the location information of the added character.
-
-If you do not initialize the location information, it may not click normally.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/a8b4e5b8-bb80-4df9-a117-c5603149b25a)
-
-4) Click to set Prefabs properties for script ‘Player Obj’ inside ‘SamplePlayer’ Inspector.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/a104c5ea-5710-4ec7-9be8-6c8c21edc3df)
-
-5) When the ‘Select SPUM_Prefabs’ window appears, select the character prefabs you placed.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/67def854-eb68-4a4f-bf66-f7a6dc802682)
-
-
-
-
-
-
-
+To use a unit in your own scene, see [Use characters in your game](https://github.com/soonsoon2/SPUM/wiki/Export-SPUM-characters).

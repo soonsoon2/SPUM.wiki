@@ -1,99 +1,47 @@
-# Install Compatibility
+# Requirements
 
-**1. Installation Environment**
-SPUM is available in the Unity version below.
+* **Paid version: Unity 6000.0 ~ 6000.3 (Built-in Render Pipeline).** Tested with Unity 6000.0 and 6000.3.
+* **Free version: Unity 2022.3 ~ 6000.3 (Built-in Render Pipeline).** Tested with Unity 2022.3, 2023.2, 6000.0, 6000.3 and 6000.5.
+* **Required Unity packages:** uGUI and 2D Sprite. The paid package installs them for you when you import it. The free project already has them.
+* **Input:** works with the old Input Manager, the Input System, or both.
+* **Platforms:** the SPUM maker runs in the Unity Editor on Windows and macOS. Saved prefabs can be used in builds for any platform Unity supports.
 
-* Unity 2019.x and later stabilization version
-* Unity 2020.x and later stabilization version
-* Unity 2021. x and later stabilization version
-* More recent stabilized versions
+Older Unity versions (2019–2021) are not supported by SPUM 1.9.0. The paid version and the add-on packs need Unity 6000.0 or later.
 
-It may also be available in versions not described above, but may not be official support.
-If there is a problem using the installation above the latest version, please contact the manufacturer.
+# Install the paid version
 
-**2. Usage Compatibility**
+1. Buy [2D Pixel Unit Maker - SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715) on the Unity Asset Store.
+2. In Unity, open **Window → Package Manager**, choose **My Assets**, and select **2D Pixel Unit Maker - SPUM**.
+3. Press **Download**, then **Import**. Unity adds the required packages (uGUI, 2D Sprite) automatically.
+4. Open `Assets/SPUM/Scene/SPUM_Scene.unity` and press **Play**.
 
-SPUM supports the Unity Editor on the platform listed below.
+**Clean install.** If an old SPUM was in the project, or something looks broken, use **Tools → SPUM → Clean Install**. It reinstalls SPUM cleanly and opens the SPUM scene when it finishes.
 
-* Windows Desktop & Mac Standalone
-* WebGL Web
-* Android & iOS Mobile
+# Install the free version
 
-< It is compatible with many other platforms.>
+**Option A — open the `Unity` folder as a project**
 
-However, it is officially used in the Editor environment of the platform, so it is not that SPUM’s editor function can be built and used as it is.
+1. Download [soonsoon2/SPUM](https://github.com/soonsoon2/SPUM) (Code → Download ZIP) or clone it.
+2. In Unity Hub choose **Add project from disk**, select the `Unity` folder inside it, and open it with Unity 2022.3 ~ 6000.3 (Built-in Render Pipeline). With Unity 2023.2, use Option B: the Input System package in this project does not compile there.
+3. Open `Assets/SPUM/Scene/SPUM_Scene.unity` and press **Play**.
 
-*. Most features of SPUM are available on the Unity Editor, and most features are not available after the build.
+**Option B — add it to your own project**
 
-# Setting an environment
+1. Download `SPUM_1.9.0_Free.unitypackage` from [Releases](https://github.com/soonsoon2/SPUM/releases).
+2. Drag the file into your project and press **Import**.
+3. Open `Assets/SPUM/Scene/SPUM_Scene.unity` and press **Play**.
 
-1. Install SPUM in Unity Editor
-*. This tutorial was created in the Mac environment, Unity 2021.3.14f1 version.
+# Check the install
 
+* SPUM's files are in `Assets/SPUM`. Parts are in `Assets/SPUM/Resources/Addons/<pack>`, and each pack has an `Index.json`.
+* There is no install button any more (older versions had "Install Resources Data").
+* If the parts list is empty or an add-on does not appear, select **SPUM_Manager** in the Hierarchy and press **REGENERATE DATA & LOAD PACKAGES** in the Inspector. The Console shows the packages it loaded.
+* SPUM's screen is laid out for 1920×1080. Set the Game view to 1920×1080 (or Full HD) for the best result.
 
-[![Video Label](https://img.youtube.com/vi/lnvNWuovnRs/0.jpg)](https://youtu.be/lnvNWuovnRs)
+# Update SPUM
 
-1) In the Unity Editor, create a new project to install SPUM.
-If you are adding SPUM to an existing project, you do not need to create a new project.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f76f9ca5-0e02-4bcf-ba58-891102cd933c)
-
-
-
-2) In the Unity Editor, enter [Windows – Package Manager].
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f2b5785d-c2d3-4a03-b771-492750a7b0e6)
-
-
-3) Press the ‘Packages’ button in the upper left corner to select ‘My Assets’ where you can view the list of my purchased assets.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/8654f545-b3a6-498e-86e1-ef9873ce6801)
-
-
-
-4) Select [2D Pixel Unit Maker – SPUM] from the purchase list. This activates the ‘Download’ button in the lower right.
-Press the ‘Download’ button to prepare for import.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/76574543-6272-4295-963f-13fee60c1125)
-
-
-
-5) Once ‘Download’ is complete, you can add it to the Unity project through ‘Import’.
-Press the ‘Import’ button to add SPUM to the Unity project.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f24466e4-6ef9-4db6-afeb-d1d377cb993e)
-
-
-6) When the ‘Import Unity Package’ window appears, check the resources to be added and press the ‘Import’ button in the lower right to proceed with the import process.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/f0dda2d2-3c30-4335-bae2-eb7b682b2787)
-
-
-7) Once added, you can check the SPUM folder and resources in Unity’s project folder as shown below.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/7fc0b2f2-eff8-4118-9732-2f386cdd3388)
-
-
-8) To use SPUM, you must run the [SPUM-Scene-SPUM_Scene] scene file.
-Open the scene.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/0f690f39-a780-4da1-99ce-2b8e95af9826)
-
-
-9) When you open ‘SPUM_Scene’, the object ‘SPUM_Manager’ is visible on the Hierarchy tab.
-When you select that object, you will see the warning message “You need to install SPUM Sprite Data by below install buttons” printed on the ‘SPUM_Manager’ component.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/b7b77c28-8a0a-4cfb-83f4-8cbbc63e5f45)
-
-
- Press the ‘Install Resources Data’ button to install the initial resource environment required for SPUM use.
-
-
-10) SPUM resource installation is complete. Now, we need to check some things to use SPUM.
-
- SPUM is available in 2D views.
-Therefore, we recommend that you click the “2D” tab in the thin window to set it to the 2D screen and use it.
-
- To use SPUM, the required resources must be located within the [Assets-Resources-SPUM folder]. If these data are lost, it may not be possible to create and save characters correctly. You can identify the problem through the log messages in the SPUM_Manager or Unity Console window.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/1dd9b029-0ccc-4871-9eb8-e83e50046e65)
+* **Back up your units first:** `Assets/SPUM/Resources/Units`.
+* **Paid 1.7.0 or later → 1.9.0:** delete the old `Assets/SPUM` folder (keep your backup), then import 1.9.0, or use **Tools → SPUM → Clean Install**. Put your units back in `Assets/SPUM/Resources/Units`.
+* **Paid 1.6.x or earlier:** these versions kept parts in `Assets/Resources/SPUM`. Delete both `Assets/SPUM` and `Assets/Resources/SPUM`, then install 1.9.0. Units from these versions use an old format and may not open; if a unit shows missing parts, make it again.
+* **Free 1.0.2 → free 1.9.0:** delete `Assets/SPUM` and `Assets/Resources/SPUM`, then install the free 1.9.0. Characters made with 1.0.2 are stored in `Assets/Resources/SPUM/SPUM_Units`, so this step deletes them, and they cannot be opened in 1.9.0. To keep using them, copy the whole project first or install 1.9.0 in a new project.
+* **Free 1.9.0 → paid 1.9.0:** back up your units and import the paid SPUM into the same project. Units made with the free version open in the paid version.

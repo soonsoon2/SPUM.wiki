@@ -1,83 +1,35 @@
-# SPUM 이란?
+# SPUM이란?
 
-SPUM (Soonsoon Pixel Unit Maker ) 은 유니티 기반 게임 개발을 하는 개발자들을 위해서, 2D 픽셀 디자인의 캐릭터를 생성할 수 있도록 도움을 주는 캐릭터 생성기 어셋입니다.
+SPUM(Soonsoon Pixel Unit Maker)은 Unity 에디터에서 2D 픽셀 캐릭터를 만드는 도구입니다. 몸, 머리, 옷, 갑옷, 무기 같은 파츠를 조합하고 색과 애니메이션을 정해 Unity 프리팹으로 저장합니다.
 
-SPUM 의 캐릭터 생성 기능은 유니티 에디터에서만 사용이 가능합니다.
+* 저장한 캐릭터는 Animator가 붙은 Unity 프리팹입니다. 빌드한 게임에서도 씁니다.
+* 제작 화면은 Unity 에디터 안에서만 돌아갑니다.
+* 스프라이트 시트 내보내기(베타)로 시트 이미지와 GIF도 만들 수 있습니다.
 
-( 향후 업데이트될 수 있습니다. )
+![SPUM 1.9.0](https://github.com/soonsoon2/SPUM/wiki/images/190/01_main.png)
 
-스펌을 통해서 생성이 가능한 캐릭터 의 저장 형태는, 유니티 Prefab, Sprite Sheet 이미지, Gif 재생 이미지 입니다.
+# 무료판과 유료판
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/344e3290-b603-45f2-8417-f6e4bca5717f)
+SPUM은 아래 두 곳에서만 공식으로 받을 수 있습니다.
 
-# SPUM 구매
+| | 유료판 | 무료판 |
+|---|---|---|
+| 받는 곳 | [Unity 에셋스토어 — 2D Pixel Unit Maker - SPUM](https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715) | [GitHub — soonsoon2/SPUM](https://github.com/soonsoon2/SPUM) |
+| SPUM Manager | 1.9.0 | 1.9.0 (같은 코드) |
+| 몸 | 13종(사람, 엘프, 오크, 데빌, 스켈레톤) | 사람 1종 |
+| 파츠 | 파츠 그림 200장 이상(Legacy, Ver121, Ver300) | 29개: 눈 2, 머리 3, 수염 2, 옷 6, 바지 3, 투구 3, 갑옷 3, 무기 5, 등 장식 2 |
+| 애니메이션 | 전체(말 탄 동작 포함) | 14개 |
+| 말 | 있음 | 없음 |
+| 상업 이용 | 에셋스토어 EULA에 따라 가능 | 불가, 비상업만 ([무료판 라이선스](https://github.com/soonsoon2/SPUM/blob/master/README.ko.md#라이선스)) |
 
-SPUM 은 현재 유니티 어셋 전용으로 제작 되어서 판매중입니다.
+두 판은 SPUM Manager와 폴더 구조가 같아서, 무료판에서 만든 유닛이 유료판에서 열리고 애드온 팩도 양쪽에서 씁니다.
 
-공식적으로 유니티 어셋스토어를 통해서만 구매 및 사용이 가능합니다.
+다른 곳에서 받은 SPUM은 공식 사본이 아니며 지원하지 않습니다.
 
-**Unity Asset Store**
-Link to Purchase :  
-https://assetstore.unity.com/packages/2d/characters/2d-pixel-unit-maker-spum-188715
+# 라이선스
 
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/cb7a6dc7-c692-4d4f-9a74-35424b6f558e)
+**유료판과 애드온.** 이용 권리는 [Unity Asset Store EULA](https://unity.com/legal/as-terms)와 각 패키지 안의 라이선스 문서를 따릅니다. SPUM Base 회원은 [SPUM Base 약관](https://spum.soonsoon.ai/terms/)도 함께 보세요. 약관은 광고·홍보 사용 허락과 AI 도구 사용 규칙을 더하며, 에셋스토어 라이선스가 허락하는 범위를 줄이지 않습니다.
 
-# 사용자 라이센스
+**무료판.** 무료판은 [저장소 README의 라이선스](https://github.com/soonsoon2/SPUM/blob/master/README.ko.md#라이선스)를 따릅니다.
 
-**1. SPUM 유료 라이센스 안내**
-
-SPUM 유료 버전을 활용하여 만든 리소스는 상업적 용도로 사용 가능합니다.
-
-단, 현재 스펌은 유니티 에디터 전용으로, 유니티를 사용한 게임 프로젝트 외, 유니티 EULA 에서 정의하고 있는 분야 외에서는 사용이 불가능합니다. 
-
-**[[Standard Unity Asset Store EULA 살펴보기](https://unity.com/legal/as-terms)]**
-
-이외 사용을 위헤서는 별도의 사용 라이센스 계약을 체결해야합니다.
-
-**2. SPUM 무료 라이센스 안내**
-
-SPUM 무료 버젼을 활용하여 만든 리소스는 상업적 용도로 사용 불가능합니다.
-무료 버젼의 경우는 개인의 학습 및 테스트 제작을 위해서 제공되는 라이센스 입니다.
-이외 사용을 위헤서는 별도의 사용 라이센스 계약을 체결해야합니다.
-
-문의  
-[soonsoon@soonsoons.com](mailto:soonsoon@soonsoons.com)
-
-# SPUM 무료버전
-
-**1. 들어가기에 앞서**
-
-SPUM 무료버전은 개인 사용자/학생/아마추어 개발자 대상으로 SPUM 체험을 위해 배포되는 버전입니다.  
-
-**2. SPUM 무료버전 다운로드 및 환경구축**
-
-1) SPUM 무료버전 다운로드를 위해 아래 링크로 접속합니다.
-
-SPUM 무료버전 링크 – **https://github.com/soonsoon2/SPUM/releases/tag/free**
-
-2) ‘SPUM_1.0.2._Free.unitypackage’ 를 클릭하여 다운로드 합니다.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/d1ffab95-4fb3-411a-8840-8a4a9c67979f)
-
-3) 다운로드한 ‘SPUM_1.0.2._Free.unitypackage’ 을 유니티 프로젝트에 Drag&Drop 합니다.
-
-이후 ‘Import’ 를 클릭하여 파일을 추가합니다.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/67d52b10-8b84-4608-815b-ab21bd8c92c5)
-
-4) [Assets->SPUM->Scene] 경로 내 ‘SPUM_Scene’ 을 더블클릭해 실행합니다.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/71dfcaf6-9dbb-4b5f-b4e2-da221cbf6cb6)
-
-5) ‘SPUM_Scene’ 의 Hierarchy 내부 ‘SPUM_Manager’ 를 선택합니다.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/ad7b304a-1be0-40e5-bda8-06d4bd946da3)
-
-6) 최초 리소스를 불러오기 위해 Inspector 내부 ‘Install Resources Data’ 를 클릭합니다.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/33c0ce11-987e-4822-ac58-90d3a3a11d11)
-
-7) 해당 씬을 실행하면 SPUM 무료버전이 정상적으로 동작하는 것을 확인할 수 있습니다.
-
-![image](https://github.com/soonsoon2/SPUM/assets/25531159/17a48302-d3a7-4ccf-955d-40e53b867ceb)
-
+라이선스 문의: soonsoon@soonsoons.com
