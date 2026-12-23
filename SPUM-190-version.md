@@ -27,4 +27,4 @@ Released for Unity 6000.0 ~ 6000.3 (Built-in Render Pipeline; tested 6000.0, 600
 * 1.8.x: SPUM CG (concept generator), hair mask button, closed-eye key frame, many load and package fixes. See [1.8.0](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG).
 * 1.7.0: new resource folder system, clean install, animation state and preset editor. See [1.7.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-introducing-English-version).
 
-The full list is in the Version History of `Assets/SPUM/README.txt`.
+The full list is in the Version History of `Assets/SPUM/README.txt` in the paid package.

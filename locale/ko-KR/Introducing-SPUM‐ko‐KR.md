@@ -30,6 +30,6 @@ SPUM은 아래 두 곳에서만 공식으로 받을 수 있습니다.
 
 **유료판과 애드온.** 이용 권리는 [Unity Asset Store EULA](https://unity.com/legal/as-terms)와 각 패키지 안의 라이선스 문서를 따릅니다. SPUM Base 회원은 [SPUM Base 약관](https://spum.soonsoon.ai/terms/)도 함께 보세요. 약관은 광고·홍보 사용 허락과 AI 도구 사용 규칙을 더하며, 에셋스토어 라이선스가 허락하는 범위를 줄이지 않습니다.
 
-**무료판.** 무료판은 [저장소 README의 라이선스](https://github.com/soonsoon2/SPUM/blob/master/README.ko.md#라이선스)를 따릅니다.
+**무료판.** 무료판은 비상업 용도로만 쓸 수 있고, AI 학습에는 쓸 수 없습니다. 전체 조건은 [저장소 README의 라이선스](https://github.com/soonsoon2/SPUM/blob/master/README.ko.md#라이선스)에 있습니다.
 
 라이선스 문의: soonsoon@soonsoons.com

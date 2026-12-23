@@ -30,6 +30,6 @@ If SPUM came from anywhere else, it is not an official copy and we cannot suppor
 
 **Paid version and add-ons.** Your rights come from the [Unity Asset Store EULA](https://unity.com/legal/as-terms) and the license text inside each package. SPUM Base members can also read the [SPUM Base terms](https://spum.soonsoon.ai/terms/) ([English](https://spum.soonsoon.ai/terms/en/)), which add permissions for promotion and rules for AI tools. The terms never narrow what the Asset Store license allows.
 
-**Free version.** The free version follows the license in the [repository README](https://github.com/soonsoon2/SPUM#license).
+**Free version.** The free version is for non-commercial use only and must not be used for AI training. The full license is in the [repository README](https://github.com/soonsoon2/SPUM#license).
 
 Questions about licenses: soonsoon@soonsoons.com

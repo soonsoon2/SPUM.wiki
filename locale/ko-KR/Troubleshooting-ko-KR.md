@@ -28,7 +28,7 @@ SPUM 씬의 Hierarchy에서 **SPUM_Manager**를 고르고 Inspector의 **REGENER
 
 ### 버튼이 반응하지 않거나 입력 오류가 남
 
-SPUM은 Input Manager와 Input System을 모두 지원합니다. **Edit → Project Settings → Player → Active Input Handling**을 확인하세요. *Both*는 항상 됩니다. *Input System Package (New)*라면 Input System 패키지가 설치되어 있어야 합니다.
+SPUM은 Input Manager와 Input System을 모두 지원합니다. **Edit → Project Settings → Player → Active Input Handling**을 확인하세요. *Both*는 항상 됩니다. *Input System Package (New)* 라면 Input System 패키지가 설치되어 있어야 합니다.
 
 ### 화면 배치가 깨지거나 시트 내보내기 이미지가 회색임
 

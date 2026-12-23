@@ -24,7 +24,7 @@ Unity 6000.0 ~ 6000.3 (Built-in Render Pipeline)용으로 나왔습니다(6000.0
 
 ## 이전 버전
 
-* 1.8.x: SPUM CG(컨셉 생성), 머리카락 마스크 버튼, 눈 감기 키 프레임, 불러오기·패키지 수정 다수. [1.8.0](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG) 참고.
+* 1.8.x: SPUM CG(컨셉 생성), 머리카락 마스크 버튼, 눈 감기 키 프레임, 불러오기·패키지 수정 다수. [1.8.0(영문)](https://github.com/soonsoon2/SPUM/wiki/180-version-%E2%80%90-SPUM-CG) 참고.
 * 1.7.0: 새 리소스 폴더 구조, 클린 설치, 애니메이션 상태·프리셋 편집. [1.7.0](https://github.com/soonsoon2/SPUM/wiki/SPUM-170-version-Korean-introducing) 참고.
 
-전체 목록은 `Assets/SPUM/README.txt`의 Version History에 있습니다.
+전체 목록은 유료판 `Assets/SPUM/README.txt`의 Version History에 있습니다.
